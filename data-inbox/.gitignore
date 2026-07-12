@@ -1,0 +1,6 @@
+# Don't commit the actual Access exports / file-share dumps.
+# The folder itself is tracked (via README.md) so it always exists,
+# but any data files you drop in here stay local.
+*
+!.gitignore
+!README.md
