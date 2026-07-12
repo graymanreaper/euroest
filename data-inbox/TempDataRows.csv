@@ -1,0 +1,44 @@
+15039,"Entire Estimate",,,,,,,,,,,,,,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",
+15042,"+--INBOUND SYSTEMATIC WORKS",,,,,,,,,,,,,,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",
+15043,,,"ISW0005","Liquid Tank  (includes Int & Ext Visual, air test of tank/steam tubes)",1.50,$0.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15044,,,"ISW0012","UT Test / Map During Estimation    ",1.00,$8.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15045,"         Total Savings - INBOUND SYSTEMATIC WORKS","0",,,,,,,,,,,,,,,,,
+15046,"+--TANK EXTERIOR",,,,,,,,,,,,,,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",
+15047,,,"TKOUT0006","Acid Wash Exterior",2.00,$51.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15048,,,"TKOUT0009","Calibration chart - Install Eurotainer supplied ",0.50,$5.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15049,,,"TKOUT0017","Decal - Complete redecal (all decals & logos)",4.00,$125.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15050,,,"TKOUT0030","Remove placards & stencils",1.00,$10.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15051,"         Total Savings - TANK EXTERIOR","0",,,,,,,,,,,,,,,,,
+15054,"+--FRAME",,,,,,,,,,,,,,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",
+15055,,,"STRUC0054","Side Diagonal Brace 4""x2"" Section 1 foot",1.50,$13.49,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15056,,,"STRUC0041","Ladder Fabricate",6.00,$87.40,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15057,,,"STRUC0028","Header - Top - Front/ Rear 4X4 Insert 1 foot ",1.50,$11.83,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15058,,,"STRUC0014","Crossmember 4X4 Replace-Brenner (Bttm)",2.00,$60.80,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15059,"         Total Savings - FRAME","0",,,,,,,,,,,,,,,,,
+15060,"+--CLADDING",,,,,,,,,,,,,,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",
+15061,,,"RPCLA0003","ALU overlay patch incl TIR rivets 1'X3'",1.75,$13.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15062,"         Total Savings - CLADDING","0",,,,,,,,,,,,,,,,,
+15063,"+--ACCESSORIES",,,,,,,,,,,,,,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",
+15064,,,"ACCES0032","Manlid gasket - PTFE Rope Gasket replace",0.50,$11.58,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15065,,,"ACCES0038","Outlet flange - 3"" BSP Threaded S.S.",0.25,$98.14,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15066,,,"ACCES0047","Remote trip - resecure cable",0.25,$5.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15067,,,"ACCES0058","TIR seal replace ",0.50,$4.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15068,"         Total Savings - ACCESSORIES","0",,,,,,,,,,,,,,,,,
+15069,"+--VALVES",,,,,,,,,,,,,,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",
+15070,,,"RDISC0008","Bursting discs 65mm (3.75 & 4.4 Bar)",0.50,$85.13,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15071,,,"VALVE0029","Foot & Butterfly valves - remove, clean, refurbish, & reinstall",3.00,$25.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15072,,,"SRV0002","Gauges S.S. liquid filled (0-6 bar, reads in bar & PSI)",0.50,$28.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15073,,,"SRV0006","SRV - flame screens - replace",0.25,$25.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15074,,,"SRV0008","SRV - Ft Vale - Reburbishment (complete seal change)",4.00,$75.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15075,,,"VALVE0037","Tir wire seal all valve mounting bolts",1.50,$12.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15076,"         Total Savings - VALVES","0",,,,,,,,,,,,,,,,,
+15077,"+--TANK INTERIOR",,,,,,,,,,,,,,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",
+15078,,,"DISCO0001","Buffing - due to staining - 100%",8.00,$90.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15079,,,"PNP0001","Passivation of complete interior",3.00,$64.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15080,,,"CORR0003","Pit repair - Weld - per pit (0-30 pits)",0.50,$2.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15081,,,"TKIN0008","UT Test after any internal work/repairs",1.00,$8.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15082,"         Total Savings - TANK INTERIOR","0",,,,,,,,,,,,,,,,,
+15083,"+--TESTING",,,,,,,,,,,,,,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",
+15084,,,"AIR0001","2.5 year statutory test - Liquid",3.00,$48.00,$0.00,,,,,$37.00,,1.00,"Wylie Storage",9/12/2006 0:00:00,"SECS 123456-7","STS Houston",1.00
+15085,"         Total Savings - TESTING","0",,,,,,,,,,,,,,,,,
+15086,"Total Savings - Entire Estimate","0",,,,,,,,,,,,,,,,,

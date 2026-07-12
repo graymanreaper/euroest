@@ -1,0 +1,350 @@
+4261,"STRUC0047","FRAME","Saddle plates Insert 1'X1'",1.50,$55.50,$31.50,$0.00,$87.00,,67.12
+4262,"STRUC0048","FRAME","Side Diagonal Brace - Brenner",1.75,$64.75,$60.81,$0.00,$125.56,,67.13
+4263,"STRUC0049","FRAME","Side Diagonal Brace - BSLT",2.25,$83.25,$60.81,$0.00,$144.06,,67.14
+4264,"STRUC0050","FRAME","Side Diagonal Brace - CIMC (full frame) (Short 3'x5"")",2.25,$83.25,$60.81,$0.00,$144.06,,67.15
+4265,"STRUC0051","FRAME","Side Diagonal Brace - Consani (top - including cladding flashing)",4.00,$148.00,$75.00,$0.00,$223.00,,67.16
+4266,"STRUC0052","FRAME","Side Diagonal Brace - Fruehauf (including bottom mod attachment)",4.00,$148.00,$75.00,$0.00,$223.00,,67.17
+4267,"STRUC0053","FRAME","Side Diagonal Brace - UBH (including cladding flashing)",4.00,$148.00,$75.00,$0.00,$223.00,,67.18
+4268,"STRUC0054","FRAME","Side Diagonal Brace 4""x2"" Section 1 foot",1.50,$55.50,$13.49,$0.00,$68.99,,67.19
+4269,"RPCLA0003","CLADDING","ALU overlay patch incl TIR rivets 1'X3'",1.75,$64.75,$13.00,$0.00,$77.75,,174.75
+4270,"STRUC0056","FRAME","Side rail - Bottom 6X4 w/o saddle plates Insert 1 foot ",2.00,$74.00,$11.50,$0.00,$85.50,,67.21
+4271,"STRUC0044","FRAME","Modify to for installation of fusible link (convert from link type to pull cable)",1.50,$55.50,$45.00,$0.00,$100.50,,67.09
+4272,"STRUC0058","FRAME","Side rail - Bottom 6X4 w/o saddle plates Replace Complete - Brenner",7.00,$259.00,$235.00,$0.00,$494.00,,67.23
+4273,"STRUC0059","FRAME","Side rail - Bottom 6X4 w/o saddle plates Replace Complete - Consani",11.00,$407.00,$325.00,$0.00,$732.00,,67.24
+4274,"STRUC0060","FRAME","Side rail - Bottom 6X4 w/o saddle plates Replace Complete - Containering",11.00,$407.00,$325.00,$0.00,$732.00,,67.25
+4275,"STRUC0061","FRAME","Side rail - Bottom 6X4 w/o saddle plates Section 1 foot ",2.00,$74.00,$18.03,$0.00,$92.03,,67.26
+4276,"STRUC0062","FRAME","Side rail - Bottom 6X4 w/o saddle plates (each additional foot) ",0.50,$18.50,$12.75,$0.00,$31.25,,67.27
+4277,"STRUC0063","FRAME","Side rail - Bottom 6X4 with saddle plates Insert 1 foot (under saddle plate) ",2.00,$74.00,$11.50,$0.00,$85.50,,67.28
+4278,"STRUC0064","FRAME","Side rail - Bottom 6X4 with saddle plates Replace ",12.00,$444.00,$300.00,$0.00,$744.00,,67.29
+4279,"STRUC0065","FRAME","Side rail - Bottom 6X4 with saddle plates Section 1 foot (under saddle plate) ",3.00,$111.00,$25.00,$0.00,$136.00,,67.30
+4280,"STRUC0055","FRAME","Side Diagonal Brace 4""x2"" Section (each additional foot)",0.25,$9.25,$5.65,$0.00,$14.90,,67.20
+4281,"STRUC0035","FRAME","Header - Top - Front/ Rear Replace - Consani",4.50,$166.50,$70.00,$0.00,$236.50,,67.00
+4282,"STRUC0025","FRAME","Crossmember 4X4 Section (each additional foot)",0.50,$18.50,$7.59,$0.00,$26.09,,66.90
+4283,"STRUC0026","FRAME","Gussett plate Replace Complete   ",1.00,$37.00,$18.26,$0.00,$55.26,,66.91
+4284,"STRUC0027","FRAME","Gussett plate Straighten",0.50,$18.50,$5.00,$0.00,$23.50,,66.92
+4285,"STRUC0028","FRAME","Header - Top - Front/ Rear 4X4 Insert 1 foot ",1.50,$55.50,$11.83,$0.00,$67.33,,66.93
+4286,"STRUC0029","FRAME","Header - Top - Front/ Rear 4X4 Insert (each additional foot) ",0.25,$9.25,$7.30,$0.00,$16.55,,66.94
+4287,"STRUC0030","FRAME","Header - Top - Front/ Rear 4X4 Section 1 foot ",1.50,$55.50,$18.48,$0.00,$73.98,,66.95
+4288,"STRUC0031","FRAME","Header - Top - Front/ Rear 4X4 Section (each additional foot) ",0.25,$9.25,$13.86,$0.00,$23.11,,66.96
+4289,"STRUC0032","FRAME","Header - Top - Front/ Rear Replace - Brenner ",4.50,$166.50,$70.00,$0.00,$236.50,,66.97
+4290,"STRUC0046","FRAME","Saddle plate Replace Complete ea",9.00,$333.00,$297.51,$0.00,$630.51,,67.11
+4291,"STRUC0034","FRAME","Header - Top - Front/ Rear Replace - CIMC",4.50,$166.50,$70.00,$0.00,$236.50,,66.99
+4292,"STRUC0045","FRAME","Nuts & bolts - renew",0.25,$9.25,$6.50,$0.00,$15.75,,67.10
+4293,"STRUC0036","FRAME","Header - Top - Front/ Rear Replace - Containering",4.50,$166.50,$70.00,$0.00,$236.50,,67.01
+4294,"STRUC0037","FRAME","Header - Top - Front/ Rear Replace - Fruehauf",5.00,$185.00,$70.00,$0.00,$255.00,,67.02
+4295,"STRUC0038","FRAME","Header - Top - Front/ Rear Replace - UBH",4.50,$166.50,$70.00,$0.00,$236.50,,67.03
+4296,"STRUC0039","FRAME","Header - Top - Front/ Rear Replace - Van Hool",5.50,$203.50,$90.00,$0.00,$293.50,,67.04
+4297,"STRUC0040","FRAME","Header - Top - Front/ Rear Replace - Welfit Oddy",4.50,$166.50,$70.00,$0.00,$236.50,,67.05
+4298,"STRUC0041","FRAME","Ladder Fabricate",6.00,$222.00,$87.40,$0.00,$309.40,,67.06
+4299,"STRUC0042","FRAME","Ladder Rung - Replace ea",1.00,$37.00,$11.88,$0.00,$48.88,,67.07
+4300,"STRUC0043","FRAME","Misc Frame charge - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",67.08
+4301,"STRUC0068","FRAME","Side rail - Bottom 6X4 AFR  Section 3 foot (under wing plate)",4.00,$148.00,$55.00,$0.00,$203.00,,67.33
+4302,"STRUC0033","FRAME","Header - Top - Front/ Rear Replace - BSLT",6.00,$222.00,$95.00,$0.00,$317.00,,66.98
+4303,"STRUC0100","FRAME","Walkway - Str & Weld 1'-2'",1.00,$37.00,$3.50,$0.00,$40.50,,67.65
+4304,"STRUC0066","FRAME","Side rail - Bottom 6X4 AFR  Section 1 foot (under wing plate)",3.00,$111.00,$45.00,$0.00,$156.00,,67.31
+4305,"STRUC0091","FRAME","Sill - Bottom - Rear Replace - UBH (includes valve cut out area / support)",9.00,$333.00,$114.23,$0.00,$447.23,,67.56
+4306,"STRUC0092","FRAME","Sill - Bottom - Front/ Rear Replace - Van Hool",9.00,$333.00,$114.23,$0.00,$447.23,,67.57
+4307,"STRUC0093","FRAME","Sill - Bottom - Front Replace - Welfit Oddy",4.00,$148.00,$94.23,$0.00,$242.23,,67.58
+4308,"STRUC0094","FRAME","Sill - Bottom - Rear Replace - Welfit Oddy - (includes cut out plate area)",9.00,$333.00,$124.23,$0.00,$457.23,,67.59
+4309,"STRUC0095","FRAME","Sun shield - renew complete",15.00,$555.00,$1300.00,$0.00,$1855.00,,67.60
+4310,"STRUC0096","FRAME","Sun shield - renew nuts & bots",4.00,$148.00,$40.00,$0.00,$188.00,,67.61
+4311,"STRUC0097","FRAME","Sun shield - renew panel",5.00,$185.00,$325.00,$0.00,$510.00,,67.62
+4312,"STRUC0089","FRAME","Sill - Bottom - Rear Replace - Fruehauf",7.00,$259.00,$94.23,$0.00,$353.23,,67.54
+4313,"STRUC0099","FRAME","Walkway - Remove & reinstall for repairs under walkway - (fastners additional)",3.00,$111.00,$0.00,$0.00,$111.00,,67.64
+4314,"STRUC0088","FRAME","Sill - Bottom - Front Replace - Fruehauf",4.00,$148.00,$94.23,$0.00,$242.23,,67.53
+4315,"STRUC0101","FRAME","Walkway - Str & Weld 3'-4'",1.50,$55.50,$6.50,$0.00,$62.00,,67.66
+4316,"STRUC0102","FRAME","Walkway fastener (bolt, nylock nut, 2 washers all S.S)  per set",0.25,$9.25,$3.50,$0.00,$12.75,,67.67
+4317,"STRUC0103","FRAME","Walkway section / replacement 3 foot",1.75,$64.75,$75.00,$0.00,$139.75,,67.68
+4318,"STRUC0104","FRAME","Walkway section / replacement 6 foot",2.00,$74.00,$150.00,$0.00,$224.00,,67.69
+4319,"STRUC0105","FRAME","Walkway section / replacement 9 foot",3.00,$111.00,$225.00,$0.00,$336.00,,67.70
+4320,"STRUC0106","FRAME","Walkway section / replacement 20 foot (Full Length)",5.00,$185.00,$425.00,$0.00,$610.00,,67.71
+4321,"STRUC0107","FRAME","Wing Plate - Renew each - (includes cladding)",10.00,$370.00,$225.00,$0.00,$595.00,,67.72
+4322,"RPCLA0001","CLADDING","ALU overlay patch incl TIR rivets 1'X1'",1.00,$37.00,$7.00,$0.00,$44.00,,174.73
+4323,"HDIDP0001","HANDLING CHARGES","Handling - In",0.00,$0.00,$65.00,$0.00,$65.00,,1.01
+4324,"STRUC0098","FRAME","Sun shield - straighten & weld per section",3.00,$111.00,$25.00,$0.00,$136.00,,67.63
+4325,"STRUC0078","FRAME","Side rail - Top Insert two sides 2 foot ",1.75,$64.75,$18.44,$0.00,$83.19,,67.43
+4326,"STRUC0022","FRAME","Crossmember 4X4 Replace-Van Hool",2.00,$74.00,$62.80,$0.00,$136.80,,66.87
+4327,"STRUC0069","FRAME","Side rail - Bottom 6X4 AFR  Replace",11.00,$407.00,$325.00,$0.00,$732.00,,67.34
+4328,"STRUC0070","FRAME","Side rail - Top - Brenner",6.00,$222.00,$170.00,$0.00,$392.00,,67.35
+4329,"STRUC0071","FRAME","Side rail - Top - BSLT",6.00,$222.00,$170.00,$0.00,$392.00,,67.36
+4330,"STRUC0072","FRAME","Side rail - Top - CIMC (Full Frame)",6.00,$222.00,$170.00,$0.00,$392.00,,67.37
+4331,"STRUC0073","FRAME","Side rail - Top - Containering",6.00,$222.00,$170.00,$0.00,$392.00,,67.38
+4332,"STRUC0074","FRAME","Side rail - Top - Fruehauf",6.00,$222.00,$170.00,$0.00,$392.00,,67.39
+4333,"STRUC0075","FRAME","Side rail - Top - Van Hool",6.00,$222.00,$170.00,$0.00,$392.00,,67.40
+4334,"STRUC0090","FRAME","Sill - Bottom - Front Replace - UBH",7.00,$259.00,$94.23,$0.00,$353.23,,67.55
+4335,"STRUC0077","FRAME","Side rail - Top Insert two sides 1 foot ",1.50,$55.50,$12.88,$0.00,$68.38,,67.42
+4336,"STRUC0067","FRAME","Side rail - Bottom 6X4 AFR  Section 2 foot (under wing plate)",3.50,$129.50,$50.00,$0.00,$179.50,,67.32
+4337,"STRUC0079","FRAME","Side rail - Top Insert two sides 3 foot ",2.00,$74.00,$24.79,$0.00,$98.79,,67.44
+4338,"STRUC0080","FRAME","Side rail - Top Section 1 foot - 1.5 hrs",1.50,$55.50,$17.89,$0.00,$73.39,,67.45
+4339,"STRUC0081","FRAME","Side rail - Top Section 1 foot - 1.75 hrs",1.75,$64.75,$30.20,$0.00,$94.95,,67.46
+4340,"STRUC0082","FRAME","Side rail - Top Section 1 foot - 2 hrs",2.00,$74.00,$43.26,$0.00,$117.26,,67.47
+4341,"STRUC0083","FRAME","Side rail - Top Section 1 foot - 2.25 hrs",2.25,$83.25,$60.23,$0.00,$143.48,,67.48
+4342,"STRUC0084","FRAME","Side rail - Top Section 1 foot - 2.75 hrs",2.75,$101.75,$74.14,$0.00,$175.89,,67.49
+4343,"STRUC0085","FRAME","Sill - Bottom - Front/ Rear Replace - CIMC (Full Frame)",7.00,$259.00,$94.23,$0.00,$353.23,,67.50
+4344,"STRUC0086","FRAME","Sill - Bottom - Front/ Rear Replace - Consani",7.00,$259.00,$94.23,$0.00,$353.23,,67.51
+4345,"STRUC0087","FRAME","Sill - Bottom - Front/ Rear Replace - Containering",4.00,$148.00,$94.23,$0.00,$242.23,,67.52
+4346,"STRUC0076","FRAME","Side rail - Top - Welfit Oddy",6.00,$222.00,$170.00,$0.00,$392.00,,67.41
+4347,"TKOUT0020","TANK EXTERIOR","Misc. exterior charges - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",15.34
+4348,"TKOUT0030","TANK EXTERIOR","Remove placards & stencils",1.00,$37.00,$10.00,$0.00,$47.00,,15.44
+4349,"TKOUT0011","TANK EXTERIOR","Country Code",0.25,$9.25,$4.00,$0.00,$13.25,,15.25
+4350,"TKOUT0012","TANK EXTERIOR","CSC Plate - Replace",1.00,$37.00,$20.45,$0.00,$57.45,,15.26
+4351,"TKOUT0013","TANK EXTERIOR","CSC Plate - Resecure",0.25,$9.25,$5.00,$0.00,$14.25,,15.27
+4352,"TKOUT0014","TANK EXTERIOR","CTC Approved ",0.25,$9.25,$3.10,$0.00,$12.35,,15.28
+4353,"TKOUT0015","TANK EXTERIOR","Data Plate  - Replace (Fort Vale made)",0.75,$27.75,$75.00,$0.00,$102.75,,15.29
+4354,"TKOUT0016","TANK EXTERIOR","Data Plate  - Resecure",0.25,$9.25,$5.00,$0.00,$14.25,,15.30
+4355,"TKOUT0017","TANK EXTERIOR","Decal - Complete redecal (all decals & logos)",4.00,$148.00,$125.00,$0.00,$273.00,,15.31
+4356,"TKOUT0009","TANK EXTERIOR","Calibration chart - Install Eurotainer supplied ",0.50,$18.50,$5.00,$0.00,$23.50,,15.23
+4357,"TKOUT0019","TANK EXTERIOR","Lightning Bolt",0.25,$9.25,$4.60,$0.00,$13.85,,15.33
+4358,"TKOUT0008","TANK EXTERIOR","Calibration chart - create & install",1.00,$37.00,$70.00,$0.00,$107.00,,15.22
+4359,"TKOUT0021","TANK EXTERIOR","NO Forklift",0.25,$9.25,$12.19,$0.00,$21.44,,15.35
+4360,"TKOUT0022","TANK EXTERIOR","Placard holders - install new",1.00,$37.00,$50.00,$0.00,$87.00,,15.36
+4361,"TKOUT0023","TANK EXTERIOR","Placard holders - replace",1.50,$55.50,$50.00,$0.00,$105.50,,15.37
+4362,"TKOUT0024","TANK EXTERIOR","Product plate - Install",1.00,$37.00,$75.00,$0.00,$112.00,,15.38
+4363,"TKOUT0025","TANK EXTERIOR","Product plate - resecure",0.25,$9.25,$5.00,$0.00,$14.25,,15.39
+4364,"TKOUT0026","TANK EXTERIOR","Product plate - update",1.00,$37.00,$50.00,$0.00,$87.00,,15.40
+4365,"TKOUT0027","TANK EXTERIOR","Rear Weight Decal",0.50,$18.50,$25.10,$0.00,$43.60,,15.41
+4366,"TKOUT0028","TANK EXTERIOR","Remote Pull Decal",0.25,$9.25,$5.50,$0.00,$14.75,,15.42
+4367,"STRUC0024","FRAME","Crossmember 4X4 Section 1 foot",1.50,$55.50,$7.59,$0.00,$63.09,,66.89
+4368,"TKOUT0018","TANK EXTERIOR","Decal - Install all new decals ",3.00,$111.00,$125.00,$0.00,$236.00,,15.32
+4369,"ISW0010","INBOUND SYSTEMATIC WORKS","Remove & reinstall manway for inspection",2.00,$74.00,$0.00,$0.00,$74.00,,3.12
+4370,"HDODP0001","HANDLING CHARGES","Handling - Out",0.00,$0.00,$65.00,$0.00,$65.00,,1.02
+4371,"ISW0001","INBOUND SYSTEMATIC WORKS","AFR Corrosion Check - (per side - bearers under cladding)",7.00,$259.00,$52.00,$0.00,$311.00,,3.03
+4372,"ISW0002","INBOUND SYSTEMATIC WORKS","ANF Corrosion Check - (per wing plate top & bottom)",4.00,$148.00,$40.00,$0.00,$188.00,,3.04
+4373,"ISW0003","INBOUND SYSTEMATIC WORKS","BSL Corrosion Check - Complete (all four corner posts)",7.00,$259.00,$52.00,$0.00,$311.00,,3.05
+4374,"ISW0004","INBOUND SYSTEMATIC WORKS","Gas Tank  (includes Internal & External Visual, & pressure test of tank)",2.00,$74.00,$0.00,$0.00,$74.00,,3.06
+4375,"ISW0005","INBOUND SYSTEMATIC WORKS","Liquid Tank  (includes Int & Ext Visual, air test of tank/steam tubes)",1.50,$55.50,$0.00,$0.00,$55.50,,3.07
+4376,"ISW0006","INBOUND SYSTEMATIC WORKS","Liquid Tank  (includes Int & Ext Visual & air test of tank w/o steam tubes)",1.00,$37.00,$0.00,$0.00,$37.00,,3.08
+4377,"ISW0007","INBOUND SYSTEMATIC WORKS","Liquid Tank w/bolted manway (includes Int & Ext Visual, air test of tank/steam tubes)",2.50,$92.50,$0.00,$0.00,$92.50,,3.09
+4378,"TKOUT0010","TANK EXTERIOR","Complete unit # (Numbers & Background)",0.50,$18.50,$13.50,$0.00,$32.00,,15.24
+4379,"ISW0009","INBOUND SYSTEMATIC WORKS","Misc. inbound charges - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",3.11
+4380,"TKOUT0031","TANK EXTERIOR","Remove placards (4 stick on)",0.50,$18.50,$5.00,$0.00,$23.50,,15.45
+4381,"ISW0011","INBOUND SYSTEMATIC WORKS","Spot Buffing (per sq ft)",1.00,$37.00,$5.00,$0.00,$42.00,,3.13
+4382,"ISW0012","INBOUND SYSTEMATIC WORKS","UT Test / Map During Estimation    ",1.00,$37.00,$8.00,$0.00,$45.00,,3.14
+4383,"TKOUT0001","TANK EXTERIOR","1M-101",0.25,$9.25,$3.10,$0.00,$12.35,,15.15
+4384,"TKOUT0002","TANK EXTERIOR","1M-102",0.25,$9.25,$3.10,$0.00,$12.35,,15.16
+4385,"TKOUT0003","TANK EXTERIOR","4-Bar M.A.W.P.",0.25,$9.25,$12.19,$0.00,$21.44,,15.17
+4386,"TKOUT0004","TANK EXTERIOR","8.5 (Height)",0.25,$9.25,$4.10,$0.00,$13.35,,15.18
+4387,"TKOUT0005","TANK EXTERIOR","AAR 600",0.25,$9.25,$2.25,$0.00,$11.50,,15.19
+4388,"TKOUT0006","TANK EXTERIOR","Acid Wash Exterior",2.00,$74.00,$51.00,$0.00,$125.00,,15.20
+4389,"TKOUT0007","TANK EXTERIOR","Anchor",0.25,$9.25,$3.90,$0.00,$13.15,,15.21
+4390,"ISW0008","INBOUND SYSTEMATIC WORKS","Liquid Tank w/bolted manway (includes Int & Ext Visual & air test of tank w/o steam tubes)",2.00,$74.00,$0.00,$0.00,$74.00,,3.10
+4391,"STRUC0013","FRAME","Crack in welds or frame per 6"" (2 = 1')",0.75,$27.75,$10.00,$0.00,$37.75,,66.78
+4392,"TKOUT0029","TANK EXTERIOR","Remove & replace all Eurotainer logos (Eurotainer Supplied)",3.00,$111.00,$10.00,$0.00,$121.00,,15.43
+4393,"STRUC0004","FRAME","Corner Post Replace - Brenner",8.00,$296.00,$150.00,$0.00,$446.00,,66.69
+4394,"STRUC0005","FRAME","Corner Post Replace - BSLT",12.00,$444.00,$175.00,$0.00,$619.00,,66.70
+4395,"STRUC0006","FRAME","Corner Post Replace - CIMC (Full Frame)",12.00,$444.00,$175.00,$0.00,$619.00,,66.71
+4396,"STRUC0007","FRAME","Corner Post Replace - Consani",10.50,$388.50,$150.00,$0.00,$538.50,,66.72
+4397,"STRUC0008","FRAME","Corner Post Replace - Containering",10.50,$388.50,$150.00,$0.00,$538.50,,66.73
+4398,"STRUC0009","FRAME","Corner Post Replace - Fruehauf",8.00,$296.00,$150.00,$0.00,$446.00,,66.74
+4399,"STRUC0010","FRAME","Corner Post Replace - UBH",8.00,$296.00,$150.00,$0.00,$446.00,,66.75
+4400,"STRUC0002","FRAME","Corner Post 6""X6"" Insert (per depot manual) 1 foot",3.50,$129.50,$38.23,$0.00,$167.73,,66.67
+4401,"STRUC0012","FRAME","Corner Post Replace - Welfit Oddy",10.50,$388.50,$150.00,$0.00,$538.50,,66.77
+4402,"STRUC0001","FRAME","Corner Castings replace",4.50,$166.50,$60.50,$0.00,$227.00,,66.66
+4403,"STRUC0014","FRAME","Crossmember 4X4 Replace-Brenner (Bttm)",2.00,$74.00,$60.80,$0.00,$134.80,,66.79
+4404,"STRUC0015","FRAME","Crossmember 4X4 Replace-Brenner (Top)",2.00,$74.00,$62.80,$0.00,$136.80,,66.80
+4405,"STRUC0016","FRAME","Crossmember 4X4 Replace-BSLT",2.00,$74.00,$62.80,$0.00,$136.80,,66.81
+4406,"STRUC0017","FRAME","Crossmember 4X4 Replace-CIMC (Full frame)",2.00,$74.00,$62.80,$0.00,$136.80,,66.82
+4407,"STRUC0018","FRAME","Crossmember 4X4 Replace-Consani",4.00,$148.00,$70.80,$0.00,$218.80,,66.83
+4408,"STRUC0019","FRAME","Crossmember 4X4 Replace-Containering",4.00,$148.00,$70.80,$0.00,$218.80,,66.84
+4409,"STRUC0020","FRAME","Crossmember 4X4 Replace-Fruehauf",2.00,$74.00,$62.80,$0.00,$136.80,,66.85
+4410,"STRUC0021","FRAME","Crossmember 4X4 Replace-UBH",2.00,$74.00,$62.80,$0.00,$136.80,,66.86
+4411,"RPCLA0004","CLADDING","ALU overlay patch incl TIR rivets 1'X4'",1.75,$64.75,$16.00,$0.00,$80.75,,174.76
+4412,"STRUC0011","FRAME","Corner Post Replace - Van Hool",12.00,$444.00,$175.00,$0.00,$619.00,,66.76
+4413,"REF0002","RENOVATION","Barrel removal & reinstallation (if required for frame refurb) (Welded Frame)",30.00,$1110.00,$65.00,$0.00,$1175.00,,55.56
+4414,"TKOUT0032","TANK EXTERIOR","Renew Eurotainer logo - Large",0.75,$27.75,$5.00,$0.00,$32.75,,15.46
+4415,"TKOUT0033","TANK EXTERIOR","Renew Eurotainer logo - Small",0.50,$18.50,$5.00,$0.00,$23.50,,15.47
+4416,"TKOUT0034","TANK EXTERIOR","Replace 2"" vinyl numbers & letters ea.",0.10,$3.70,$0.25,$0.00,$3.95,,15.48
+4417,"TKOUT0035","TANK EXTERIOR","Replace 4"" vinyl numbers & letters ea.",0.10,$3.70,$0.50,$0.00,$4.20,,15.49
+4418,"TKOUT0036","TANK EXTERIOR","Steam clean complete",1.50,$55.50,$19.50,$0.00,$75.00,,15.50
+4419,"TKOUT0037","TANK EXTERIOR","Steam clean valve/manway area only",0.75,$27.75,$10.00,$0.00,$37.75,,15.51
+4420,"PAINT0001","PAINT TOUCH UP","Misc. Painting charges - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",52.52
+4421,"PAINT0002","PAINT TOUCH UP","Touch Up Paint on BARREL(by percentage 1 = 10%)",2.00,$74.00,$26.00,$0.00,$100.00,,52.53
+4422,"STRUC0003","FRAME","Corner Post 6""X6"" Insert - Each additional foot",0.25,$9.25,$18.50,$0.00,$27.75,,66.68
+4423,"REF0001","RENOVATION","Barrel removal & reinstallation (if required for frame refurb) (Bolted Frame)",20.00,$740.00,$50.00,$0.00,$790.00,,55.55
+4424,"STRUC0023","FRAME","Crossmember 4X4 Replace-Welfit Oddy",4.00,$148.00,$70.80,$0.00,$218.80,,66.88
+4425,"REF0003","RENOVATION","Blast & Paint barrel only-incl exterior wash frame",21.00,$777.00,$1150.00,$0.00,$1927.00,,55.57
+4426,"CLD0001","RENOVATION","Complete cladding renewal",75.00,$2775.00,$1525.00,$0.00,$4300.00,,55.58
+4427,"REN0001","RENOVATION","Complete renovation (frame refurb & cladding)  IMO1",100.00,$3700.00,$1800.00,$0.00,$5500.00,,55.59
+4428,"REN0002","RENOVATION","IMO1 Blast & Paint Frame-incl all new decals & exterior wash",27.00,$999.00,$403.00,$0.00,$1402.00,,55.60
+4429,"REN0003","RENOVATION","IMO5 (ANF/CKT)Blast & Paint Frame & Barrel -incl all new decals & exterior wash",44.00,$1628.00,$1900.00,$0.00,$3528.00,,55.61
+4430,"REN0004","RENOVATION","IMO5 Blast & Paint Frame & Barrel -incl all new decals & exterior wash",40.00,$1480.00,$1500.00,$0.00,$2980.00,,55.62
+4431,"CLD0002","RENOVATION","Misc Cladding renewal charge - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",55.63
+4432,"REF0004","RENOVATION","Misc Refurb charge - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",55.64
+4433,"REN0005","RENOVATION","Misc Renovation charge - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",55.65
+4434,"PAINT0003","PAINT TOUCH UP","Touch Up Paint on FRAME (by percentage 1 = 10%)",2.00,$74.00,$26.00,$0.00,$100.00,,52.54
+4435,"VALVE0026","VALVES","Discharge valve - Mecathermic internal liquid - rebuild",2.00,$74.00,$75.00,$0.00,$149.00,,266.97
+4436,"VALVE0016","VALVES","Discharge valve - Fisher internal liquid - rebuild",2.00,$74.00,$75.00,$0.00,$149.00,,266.87
+4437,"VALVE0017","VALVES","Discharge valve - Fisher internal vapor - rebuild",2.00,$74.00,$75.00,$0.00,$149.00,,266.88
+4438,"VALVE0018","VALVES","Discharge valve - Fort Vale external liquid - rebuild",2.50,$92.50,$95.00,$0.00,$187.50,,266.89
+4439,"VALVE0019","VALVES","Discharge valve - Fort Vale external vapor - rebuild",2.50,$92.50,$95.00,$0.00,$187.50,,266.90
+4440,"VALVE0020","VALVES","Discharge valve - Fort Vale internal liquid - rebuild",2.50,$92.50,$55.00,$0.00,$147.50,,266.91
+4441,"VALVE0021","VALVES","Discharge valve - Fort Vale internal vapor - rebuild",2.50,$92.50,$55.00,$0.00,$147.50,,266.92
+4442,"VALVE0022","VALVES","Discharge valve - Internal liquid valve (remove & reinstall - rebuilt @ FV)",1.00,$37.00,$10.00,$0.00,$47.00,,266.93
+4443,"VALVE0023","VALVES","Discharge valve - Internal vapor valve (remove & reinstall - rebuilt @ FV)",1.00,$37.00,$10.00,$0.00,$47.00,,266.94
+4444,"RPCLA0002","CLADDING","ALU overlay patch incl TIR rivets 1'X2'",1.25,$46.25,$10.00,$0.00,$56.25,,174.74
+4445,"VALVE0025","VALVES","Discharge valve - Mecathermic external vapor - rebuild",2.00,$74.00,$55.00,$0.00,$129.00,,266.96
+4446,"VALVE0013","VALVES","Discharge valve - External vapor valve (remove & reinstall - rebuilt @ FV)",1.00,$37.00,$10.00,$0.00,$47.00,,266.84
+4447,"VALVE0027","VALVES","Discharge valve - Mecathermic internal vapor - rebuild",2.00,$74.00,$75.00,$0.00,$149.00,,266.98
+4448,"VALVE0028","VALVES","Discharge valve - Paint valves (each) (includes blasting exterior in cabinet)",1.00,$37.00,$20.00,$0.00,$57.00,,266.99
+4449,"VALVE0029","VALVES","Foot & Butterfly valves - remove, clean, refurbish, & reinstall",3.00,$111.00,$25.00,$0.00,$136.00,,267.00
+4450,"VALVE0030","VALVES","Footvalve - Fort Vale - renew o-ring",0.50,$18.50,$8.50,$0.00,$27.00,,267.01
+4451,"VALVE0031","VALVES","Footvalve - gasket - valve to tank renew (without valve work)",1.00,$37.00,$3.64,$0.00,$40.64,,267.02
+4452,"VALVE0032","VALVES","Footvalve - Perolo - renew o-ring",0.50,$18.50,$20.00,$0.00,$38.50,,267.03
+4453,"VALVE0033","VALVES","Footvalve - replace handle w/washer & screw (FV 0645-0557-0552)",0.50,$18.50,$35.00,$0.00,$53.50,,267.04
+4454,"VALVE0034","VALVES","Footvalve - shaft seals only renew (FV 826-00SK)",2.25,$83.25,$7.50,$0.00,$90.75,,267.05
+4455,"VALVE0024","VALVES","Discharge valve - Mecathermic external liquid - rebuild",2.00,$74.00,$55.00,$0.00,$129.00,,266.95
+4456,"VALVE0004","VALVES","Blacko Ball Valve 3"" - refurbish 371/00SK",1.00,$37.00,$29.40,$0.00,$66.40,,266.75
+4457,"VALVE0002","VALVES","Airline Valve - 3/4"" Air Valve S.S.",0.50,$18.50,$30.00,$0.00,$48.50,,266.65
+4458,"VALVE0003","VALVES","Airline Valve - Fort Vale - refurbish",1.00,$37.00,$12.00,$0.00,$49.00,,266.66
+4459,"RDISC0001","VALVES","Bursting disc - Misc - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",266.67
+4460,"RDISC0002","VALVES","Bursting disc replacement gasket (when removing disc)",0.50,$18.50,$4.68,$0.00,$23.18,,266.68
+4461,"RDISC0003","VALVES","Bursting discs - 10"" (peroxide tank)",1.00,$37.00,$335.98,$0.00,$372.98,,266.69
+4462,"RDISC0004","VALVES","Bursting discs - 3"" (18.5 bar)",1.00,$37.00,$388.00,$0.00,$425.00,,266.70
+4463,"RDISC0005","VALVES","Bursting discs - 3"" (22 bar)",1.00,$37.00,$388.00,$0.00,$425.00,,266.71
+4464,"RDISC0006","VALVES","Bursting discs - 3"" (27.5 bar)",1.00,$37.00,$388.00,$0.00,$425.00,,266.72
+4465,"VALVE0015","VALVES","Discharge valve - Fisher external vapor - rebuild",2.00,$74.00,$55.00,$0.00,$129.00,,266.86
+4466,"RDISC0008","VALVES","Bursting discs 65mm (3.75 & 4.4 Bar)",0.50,$18.50,$85.13,$0.00,$103.63,,266.74
+4467,"VALVE0014","VALVES","Discharge valve - Fisher external liquid - rebuild",2.00,$74.00,$55.00,$0.00,$129.00,,266.85
+4468,"VALVE0005","VALVES","Blacko Ball Valve 3"" - remove, clean & reinstall",1.00,$37.00,$10.00,$0.00,$47.00,,266.76
+4469,"VALVE0006","VALVES","Butterfly valve - clean & replace seat",1.50,$55.50,$15.00,$0.00,$70.50,,266.77
+4470,"VALVE0007","VALVES","Butterfly valve - closure plate seal (clamped) - remove & replace ",1.00,$37.00,$10.00,$0.00,$47.00,,266.78
+4471,"VALVE0008","VALVES","Butterfly valve - closure plate seal (flanged) - remove & replace ",1.25,$46.25,$10.00,$0.00,$56.25,,266.79
+4472,"VALVE0009","VALVES","Butterfly valve  Flanged renew",1.25,$46.25,$783.28,$0.00,$829.53,,266.80
+4473,"VALVE0010","VALVES","Butterfly valve - new mount gaskets installed when seals changed",0.00,$0.00,$5.42,$0.00,$5.42,,266.81
+4474,"VALVE0011","VALVES","Butterfly valve - valve shaft w/seals & disc - remove & replace ",2.50,$92.50,$175.00,$0.00,$267.50,,266.82
+4475,"VALVE0012","VALVES","Discharge valve - External liquid valve (remove & reinstall - rebuilt @ FV)",1.00,$37.00,$10.00,$0.00,$47.00,,266.83
+4476,"SRV0002","VALVES","Gauges S.S. liquid filled (0-6 bar, reads in bar & PSI)",0.50,$18.50,$28.00,$0.00,$46.50,,267.08
+4477,"RDISC0007","VALVES","Bursting discs - 3"" (34.5 bar)",1.00,$37.00,$388.00,$0.00,$425.00,,266.73
+4478,"TKIN0008","TANK INTERIOR","UT Test after any internal work/repairs",1.00,$37.00,$8.00,$0.00,$45.00,,331.40
+4479,"VALVE0035","VALVES","Footvalve - shaft w/seals renew (FV 821-0010S)",2.25,$83.25,$40.00,$0.00,$123.25,,267.06
+4480,"TKIN0003","TANK INTERIOR","Deodorize",0.50,$18.50,$6.50,$0.00,$25.00,,331.31
+4481,"TKIN0004","TANK INTERIOR","Dye check after welding & buffing (Est. per 5 sq/ft area)(Non Chlorinated)",4.00,$148.00,$50.00,$0.00,$198.00,,331.32
+4482,"TKIN0005","TANK INTERIOR","Misc internal charge - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",331.33
+4483,"TKIN0006","TANK INTERIOR","Nitrogen blanket",2.00,$74.00,$76.00,$0.00,$150.00,,331.34
+4484,"TKIN0007","TANK INTERIOR","Nitrogen purge -40 dew point",4.00,$148.00,$152.00,$0.00,$300.00,,331.35
+4485,"PNP0001","TANK INTERIOR","Passivation of complete interior",3.00,$111.00,$64.00,$0.00,$175.00,,331.36
+4486,"CORR0002","TANK INTERIOR","Pit repair - Buff  after repairs - per sq foot",0.00,$0.00,$4.50,$0.00,$4.50,,331.37
+4487,"TKIN0002","TANK INTERIOR","Bottom blank - remove welded insert (hydro test due after work performed)",3.00,$111.00,$50.00,$0.00,$161.00,,331.29
+4488,"CORR0004","TANK INTERIOR","Pit repair - Weld - per pit (31 + pits)",0.25,$9.25,$1.25,$0.00,$10.50,,331.39
+4489,"TKIN0001","TANK INTERIOR","Bottom blank - intall welded insert  (hydro test due after work performed)",4.00,$148.00,$100.00,$0.00,$248.00,,331.28
+4490,"TKIN0009","TANK INTERIOR","White Blast Interior to SA 2.5 (No Baffles)",20.00,$740.00,$90.00,$0.00,$830.00,,331.41
+4491,"TKIN0010","TANK INTERIOR","White Blast Interior to SA 2.5 (With Baffles)",25.00,$925.00,$120.00,$0.00,$1045.00,,331.42
+4492,"TKIN0011","TANK INTERIOR","Wipe interior of water",0.50,$18.50,$8.25,$0.00,$26.75,,331.43
+4493,"TKIN0012","TANK INTERIOR","Wipe interior of water w/ baffles",1.00,$37.00,$14.00,$0.00,$51.00,,331.44
+4494,"AIR0001","TESTING","2.5 year statutory test - Liquid",3.00,$111.00,$48.00,$0.00,$159.00,,348.45
+4495,"AIR0002","TESTING","2.5 year statutory test - Liquid (with bolt down manlid)",5.00,$185.00,$48.00,$0.00,$233.00,,348.46
+4496,"AIR0003","TESTING","2.5 year statutory test - Gas",8.00,$296.00,$25.00,$0.00,$321.00,,348.47
+4497,"HYD0001","TESTING","5 year statutory / hydro test - Liquid",6.00,$222.00,$31.00,$0.00,$253.00,,348.48
+4498,"HYD0002","TESTING","5 year statutory / hydro test - Liquid (with bolt down manlid)",8.00,$296.00,$31.00,$0.00,$327.00,,348.49
+4499,"CORR0003","TANK INTERIOR","Pit repair - Weld - per pit (0-30 pits)",0.50,$18.50,$2.00,$0.00,$20.50,,331.38
+4500,"SRV0010","VALVES","SRV - Mecathermic - rebuild",4.00,$148.00,$75.00,$0.00,$223.00,,267.18
+4501,"ACCES0060","ACCESSORIES","Top outlet blank gasket renew CAF envelope PTFE",0.25,$9.25,$3.02,$0.00,$12.27,,205.62
+4502,"SRV0003","VALVES","Gauges S.S. liquid filled (100-600PSI)",0.50,$18.50,$45.00,$0.00,$63.50,,267.09
+4503,"RDISC0009","VALVES","Misc rupture disc - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",267.10
+4504,"SRV0004","VALVES","Misc SRV charge - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",267.11
+4505,"VALVE0036","VALVES","Misc valve charge - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",267.12
+4506,"SRV0005","VALVES","SRV - Fisher - rebuild",3.00,$111.00,$65.00,$0.00,$176.00,,267.13
+4507,"SRV0006","VALVES","SRV - flame screens - replace",0.25,$9.25,$25.00,$0.00,$34.25,,267.14
+4508,"SRV0007","VALVES","SRV - Fort Vale IMO5 - rebuild",4.00,$148.00,$75.00,$0.00,$223.00,,267.15
+4509,"DISCO0001","TANK INTERIOR","Buffing - due to staining - 100%",8.00,$296.00,$90.00,$0.00,$386.00,,331.30
+4510,"SRV0009","VALVES","SRV - IMO5 per valve (remove & reinstall - rebuilt @ FV)",2.00,$74.00,$15.00,$0.00,$89.00,,267.17
+4511,"SRV0001","VALVES","Gauge - remove & plug",0.50,$18.50,$6.00,$0.00,$24.50,,267.07
+4512,"SRV0011","VALVES","SRV - mount gaskets - spiral wound - replace",0.00,$0.00,$15.00,$0.00,$15.00,,267.19
+4513,"SRV0012","VALVES","SRV - mount gaskets - teflon - replace",0.00,$0.00,$4.68,$0.00,$4.68,,267.20
+4514,"SRV0013","VALVES","SRV - Perollo - Refurbishment (complete seal change)",1.00,$37.00,$53.00,$0.00,$90.00,,267.21
+4515,"SRV0014","VALVES","SRV - rain cap - fill with antifreeze - IMO5",0.25,$9.25,$10.00,$0.00,$19.25,,267.22
+4516,"SRV0015","VALVES","SRV - rain cap - replace (Cap & breakaway washer)- T50 Gas Tank",0.25,$9.25,$56.68,$0.00,$65.93,,267.23
+4517,"SRV0016","VALVES","SRV - Remove & clean valve each - T11-T12 Liquid Tank",0.75,$27.75,$10.00,$0.00,$37.75,,267.24
+4518,"SRV0017","VALVES","SRV - Replacement Fort Vale T50 Gas Tank",2.00,$74.00,$1700.00,$0.00,$1774.00,,267.25
+4519,"SRV0018","VALVES","SRV - Replacement Fort Vale T11-T12  Liquid Tank",0.25,$9.25,$380.00,$0.00,$389.25,,267.26
+4520,"VALVE0037","VALVES","Tir wire seal all valve mounting bolts",1.50,$55.50,$12.00,$0.00,$67.50,,267.27
+4521,"SRV0008","VALVES","SRV - Ft Vale - Reburbishment (complete seal change)",4.00,$148.00,$75.00,$0.00,$223.00,,267.16
+4522,"ACCES0007","ACCESSORIES","Cap - 1 1/2"" Cap Gasket - Teflon",0.25,$9.25,$1.09,$0.00,$10.34,,205.09
+4523,"ACCES0017","ACCESSORIES","Cap - Resecure lanyard",0.25,$9.25,$5.00,$0.00,$14.25,,205.19
+4524,"RPCLA0028","CLADDING","Replace full panel",9.50,$351.50,$425.00,$0.00,$776.50,,175.00
+4525,"RPCLA0029","CLADDING","Replace full panel 60"" wide",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",175.01
+4526,"RPCLA0030","CLADDING","S/S strap (3"") renew (full straps only) per foot",0.25,$9.25,$5.49,$0.00,$14.74,,175.02
+4527,"ACCES0001","ACCESSORIES","Blank flange - 1 1/2"" S.S. ",0.50,$18.50,$68.51,$0.00,$87.01,,205.03
+4528,"ACCES0002","ACCESSORIES","Blank flange - 1"" S.S.",0.25,$9.25,$74.35,$0.00,$83.60,,205.04
+4529,"ACCES0003","ACCESSORIES","Blank flange - 2"" S.S. ",0.25,$9.25,$91.25,$0.00,$100.50,,205.05
+4530,"ACCES0004","ACCESSORIES","Blank flange - 3"" S.S. (FV 368/8010)",0.25,$9.25,$73.79,$0.00,$83.04,,205.06
+4531,"RPCLA0026","CLADDING","Head Replacement",9.00,$333.00,$225.00,$0.00,$558.00,,174.98
+4532,"ACCES0006","ACCESSORIES","Blank gaskets - Misc.",0.25,$9.25,$3.02,$0.00,$12.27,,205.08
+4533,"RPCLA0025","CLADDING","ALU patch around wing plate (ea wing plate)",4.00,$148.00,$40.00,$0.00,$188.00,,174.97
+4534,"ACCES0008","ACCESSORIES","Cap - 1 1/2"" S.S. Dust Cap w/cable",0.25,$9.25,$18.14,$0.00,$27.39,,205.10
+4535,"ACCES0009","ACCESSORIES","Cap - 1"" Cap Gasket - Teflon",0.25,$9.25,$1.09,$0.00,$10.34,,205.11
+4536,"ACCES0010","ACCESSORIES","Cap - 1"" S.S. Dust Cap w/cable",0.25,$9.25,$12.06,$0.00,$21.31,,205.12
+4537,"ACCES0011","ACCESSORIES","Cap - 2"" Cap Gasket - Teflon",0.25,$9.25,$1.93,$0.00,$11.18,,205.13
+4538,"ACCES0012","ACCESSORIES","Cap - 2"" S.S. Dust Cap w/cable",0.25,$9.25,$19.10,$0.00,$28.35,,205.14
+4539,"ACCES0013","ACCESSORIES","Cap - 3"" Cap Gasket - Teflon",0.25,$9.25,$1.33,$0.00,$10.58,,205.15
+4540,"ACCES0014","ACCESSORIES","Cap - 3"" S.S. Dust Cap w/cable",0.25,$9.25,$32.20,$0.00,$41.45,,205.16
+4541,"ACCES0015","ACCESSORIES","Cap - 3/4"" Cap Gasket - Teflon",0.25,$9.25,$1.09,$0.00,$10.34,,205.17
+4542,"VALVE0001","VALVES","Airline Valve - 1 1/2 threaded air valve renew",1.00,$37.00,$40.00,$0.00,$77.00,,266.64
+4543,"ACCES0005","ACCESSORIES","Blank flange - 3/4"" S.S.",0.25,$9.25,$74.35,$0.00,$83.60,,205.07
+4544,"RPCLA0015","CLADDING","ALU overlay patch incl TIR rivets 3'X6'",3.25,$120.25,$58.00,$0.00,$178.25,,174.87
+4545,"RPCLA0005","CLADDING","ALU overlay patch incl TIR rivets 2'X2'",2.00,$74.00,$16.00,$0.00,$90.00,,174.77
+4546,"RPCLA0006","CLADDING","ALU overlay patch incl TIR rivets 2'X3'",2.25,$83.25,$22.00,$0.00,$105.25,,174.78
+4547,"RPCLA0007","CLADDING","ALU overlay patch incl TIR rivets 2'X4'",2.75,$101.75,$28.00,$0.00,$129.75,,174.79
+4548,"RPCLA0008","CLADDING","ALU overlay patch incl TIR rivets 2'X5'",2.75,$101.75,$34.00,$0.00,$135.75,,174.80
+4549,"RPCLA0009","CLADDING","ALU overlay patch incl TIR rivets 2'X6'",3.25,$120.25,$40.00,$0.00,$160.25,,174.81
+4550,"RPCLA0010","CLADDING","ALU overlay patch incl TIR rivets 2'X7'",3.25,$120.25,$46.00,$0.00,$166.25,,174.82
+4551,"RPCLA0011","CLADDING","ALU overlay patch incl TIR rivets 2'X8'",3.50,$129.50,$52.00,$0.00,$181.50,,174.83
+4552,"RPCLA0012","CLADDING","ALU overlay patch incl TIR rivets 3'X3'",2.50,$92.50,$31.00,$0.00,$123.50,,174.84
+4553,"RPCLA0027","CLADDING","Misc Cladding charge - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",174.99
+4554,"RPCLA0014","CLADDING","ALU overlay patch incl TIR rivets 3'X5'",3.25,$120.25,$49.00,$0.00,$169.25,,174.86
+4555,"ACCES0018","ACCESSORIES","Dipstick - Angle type renew",0.25,$9.25,$47.00,$0.00,$56.25,,205.20
+4556,"RPCLA0016","CLADDING","ALU overlay patch incl TIR rivets 3'X7'",3.50,$129.50,$67.00,$0.00,$196.50,,174.88
+4557,"RPCLA0017","CLADDING","ALU overlay patch incl TIR rivets 3'X8'",3.50,$129.50,$76.00,$0.00,$205.50,,174.89
+4558,"RPCLA0018","CLADDING","ALU overlay patch incl TIR rivets 4'X4' ",3.50,$129.50,$52.00,$0.00,$181.50,,174.90
+4559,"RPCLA0019","CLADDING","ALU overlay patch incl TIR rivets 4'X5'",3.75,$138.75,$64.00,$0.00,$202.75,,174.91
+4560,"RPCLA0020","CLADDING","ALU overlay patch incl TIR rivets 4'X6'",3.75,$138.75,$76.00,$0.00,$214.75,,174.92
+4561,"RPCLA0021","CLADDING","ALU overlay patch incl TIR rivets 4'X7'",4.25,$157.25,$88.00,$0.00,$245.25,,174.93
+4562,"RPCLA0022","CLADDING","ALU overlay patch incl TIR rivets 4'X8'",4.50,$166.50,$100.00,$0.00,$266.50,,174.94
+4563,"RPCLA0023","CLADDING","ALU overlay patch incl TIR rivets 6""X1'",1.00,$37.00,$7.00,$0.00,$44.00,,174.95
+4564,"RPCLA0024","CLADDING","ALU overlay patch incl TIR rivets 6""x6""",0.75,$27.75,$7.00,$0.00,$34.75,,174.96
+4565,"RPCLA0013","CLADDING","ALU overlay patch incl TIR rivets 3'X4'",2.75,$101.75,$40.00,$0.00,$141.75,,174.85
+4566,"ACCES0051","ACCESSORIES","Syphon tube (renew with Eurotainer furnished tube)",1.00,$37.00,$3.02,$0.00,$40.02,,205.53
+4567,"ACCES0016","ACCESSORIES","Cap - 3/4"" S.S. Dust Cap w/cable",0.25,$9.25,$32.30,$0.00,$41.55,,205.18
+4568,"ACCES0042","ACCESSORIES","Outlet flange - 1.5"" S.S. Flange x 1 1/2"" BSP",0.25,$9.25,$72.39,$0.00,$81.64,,205.44
+4569,"ACCES0043","ACCESSORIES","Outlet flange - 2"" S.S. Flange x 1"" BSP",0.25,$9.25,$95.00,$0.00,$104.25,,205.45
+4570,"ACCES0044","ACCESSORIES","Outlet flange - 3"" S.S. Flange x 2"" BSP",0.25,$9.25,$110.00,$0.00,$119.25,,205.46
+4571,"ACCES0045","ACCESSORIES","Outlet flange - 3"" S.S. Flange x 3/4"" BSP",0.25,$9.25,$115.00,$0.00,$124.25,,205.47
+4572,"ACCES0046","ACCESSORIES","Remote trip - renew cable",1.50,$55.50,$45.00,$0.00,$100.50,,205.48
+4573,"ACCES0047","ACCESSORIES","Remote trip - resecure cable",0.25,$9.25,$5.00,$0.00,$14.25,,205.49
+4574,"ACCES0048","ACCESSORIES","Swingbolt assembly F.V. #495/1060 Renew",0.25,$9.25,$25.73,$0.00,$34.98,,205.50
+4575,"ACCES0040","ACCESSORIES","Outlet flange - 3"" Flange x 3""-A Fitting (Camlock) S.S.",0.25,$9.25,$124.61,$0.00,$133.86,,205.42
+4576,"ACCES0050","ACCESSORIES","Swingbolt pivot pin x 6 Resecure",0.25,$9.25,$2.00,$0.00,$11.25,,205.52
+4577,"ACCES0039","ACCESSORIES","Outlet flange - 3"" Flange x 2""-A Fitting (Camlock) S.S.",0.25,$9.25,$170.00,$0.00,$179.25,,205.41
+4578,"ACCES0052","ACCESSORIES","Syphon tube clean (includes new gasket)",1.50,$55.50,$8.02,$0.00,$63.52,,205.54
+4579,"ACCES0053","ACCESSORIES","Syphon tube renew (fabricate & fit)",4.00,$148.00,$350.00,$0.00,$498.00,,205.55
+4580,"ACCES0054","ACCESSORIES","Thermometer - Digital - replace",1.00,$37.00,$350.00,$0.00,$387.00,,205.56
+4581,"ACCES0055","ACCESSORIES","Thermometer - Flush mount - replace",1.00,$37.00,$70.00,$0.00,$107.00,,205.57
+4582,"ACCES0056","ACCESSORIES","Thermometer - Threaded w/flashing - replace",1.25,$46.25,$41.67,$0.00,$87.92,,205.58
+4583,"ACCES0057","ACCESSORIES","Thermometer - Threaded w/no flashing - replace",0.25,$9.25,$31.72,$0.00,$40.97,,205.59
+4584,"ACCES0058","ACCESSORIES","TIR seal replace ",0.50,$18.50,$4.00,$0.00,$22.50,,205.60
+4585,"ACCES0059","ACCESSORIES","Top outlet blank bolts x 4 renew (stainless steel)",0.25,$9.25,$15.00,$0.00,$24.25,,205.61
+4586,"HYD0003","TESTING","5 year statutory / hydro test - Gas (all valves to be rebuilt)",10.00,$370.00,$50.00,$0.00,$420.00,,348.50
+4587,"ACCES0049","ACCESSORIES","Swingbolt nut - free & ease  (each)",0.25,$9.25,$29.73,$0.00,$38.98,,205.51
+4588,"ACCES0029","ACCESSORIES","J-Bolt assembly BSL & Perollo #12 13 28 60 (F.V.) Renew",0.25,$9.25,$138.92,$0.00,$148.17,,205.31
+4589,"ACCES0019","ACCESSORIES","Dipstick - Flat type renew",0.25,$9.25,$47.00,$0.00,$56.25,,205.21
+4590,"ACCES0020","ACCESSORIES","Dipstick bracket renew",1.00,$37.00,$5.40,$0.00,$42.40,,205.22
+4591,"ACCES0021","ACCESSORIES","Dipstick- straighten",0.25,$9.25,$0.00,$0.00,$9.25,,205.23
+4592,"ACCES0022","ACCESSORIES","Document holder - drill 5mm drainhole",0.25,$9.25,$1.00,$0.00,$10.25,,205.24
+4593,"ACCES0023","ACCESSORIES","Document holder renew",0.50,$18.50,$34.48,$0.00,$52.98,,205.25
+4594,"ACCES0024","ACCESSORIES","Document holder resecure",0.25,$9.25,$5.00,$0.00,$14.25,,205.26
+4595,"ACCES0025","ACCESSORIES","Fusible link - Install (w/o modifications) (depot supplied)",0.50,$18.50,$60.00,$0.00,$78.50,,205.27
+4596,"ACCES0026","ACCESSORIES","Fusible link - Install (w/o modifications) (Eurotainer supplied)",0.50,$18.50,$5.00,$0.00,$23.50,,205.28
+4597,"ACCES0041","ACCESSORIES","Outlet flange - 3"" NPT Threaded S.S.",0.25,$9.25,$171.00,$0.00,$180.25,,205.43
+4598,"ACCES0028","ACCESSORIES","Hinge - straighten only",0.25,$9.25,$0.00,$0.00,$9.25,,205.30
+4599,"ACCES0061","ACCESSORIES","Top outlet blank plate renew",0.25,$9.25,$101.65,$0.00,$110.90,,205.63
+4600,"ACCES0030","ACCESSORIES","Manlid gasket - Gylon replace",0.00,$0.00,$290.00,$0.00,$290.00,,205.32
+4601,"ACCES0031","ACCESSORIES","Manlid gasket - Misc. - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",205.33
+4602,"ACCES0032","ACCESSORIES","Manlid gasket - PTFE Rope Gasket replace",0.50,$18.50,$11.58,$0.00,$30.08,,205.34
+4603,"ACCES0033","ACCESSORIES","Manlid gasket - Solid Teflon replace",0.00,$0.00,$108.00,$0.00,$108.00,,205.35
+4604,"ACCES0034","ACCESSORIES","Manlid gasket - Spiral Wound replace",0.00,$0.00,$200.00,$0.00,$200.00,,205.36
+4605,"ACCES0035","ACCESSORIES","Manlid gasket - Sweet White Rubber (Hypalon) replace",0.50,$18.50,$16.71,$0.00,$35.21,,205.37
+4606,"ACCES0036","ACCESSORIES","Misc accessory charge - please include full description",0.00,$0.00,$0.00,$0.00,$0.00,"Quote",205.38
+4607,"ACCES0037","ACCESSORIES","Mount gaskets - Misc.",0.25,$9.25,$3.02,$0.00,$12.27,,205.39
+4608,"ACCES0038","ACCESSORIES","Outlet flange - 3"" BSP Threaded S.S.",0.25,$9.25,$98.14,$0.00,$107.39,,205.40
+4609,"ACCES0027","ACCESSORIES","Hinge - straighten & weld",0.50,$18.50,$2.31,$0.00,$20.81,,205.29
+4610,"STRUC0057","FRAME","Side rail - Bottom 6X4 w/o saddle plates Insert each additional foot ",0.50,$18.50,$11.00,$0.00,$29.50,,67.22

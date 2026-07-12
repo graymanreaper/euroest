@@ -1,0 +1,351 @@
+1602,"Handling - In","HDIDP0001",402,1,1.00,0
+1603,"Handling - Out","HDODP0001",402,2,1.00,0
+1604,"AFR Corrosion Check - (per side - bearers under cladding)","ISW0001",403,3,1.00,0
+1605,"ANF Corrosion Check - (per wing plate top & bottom)","ISW0002",403,4,1.00,0
+1606,"BSL Corrosion Check - Complete (all four corner posts)","ISW0003",403,5,1.00,0
+1607,"Gas Tank  (includes Internal & External Visual, & pressure test of tank)","ISW0004",403,6,1.00,0
+1608,"Liquid Tank  (includes Int & Ext Visual, air test of tank/steam tubes)","ISW0005",403,7,1.00,0
+1609,"Liquid Tank  (includes Int & Ext Visual & air test of tank w/o steam tubes)","ISW0006",403,8,1.00,0
+1610,"Liquid Tank w/bolted manway (includes Int & Ext Visual, air test of tank/steam tubes)","ISW0007",403,9,1.00,0
+1611,"Liquid Tank w/bolted manway (includes Int & Ext Visual & air test of tank w/o steam tubes)","ISW0008",403,10,1.00,0
+1612,"Misc. inbound charges - please include full description","ISW0009",403,11,1.00,0
+1613,"Remove & reinstall manway for inspection","ISW0010",403,12,1.00,0
+1614,"Spot Buffing (per sq ft)","ISW0011",403,13,1.00,0
+1615,"UT Test / Map During Estimation    ","ISW0012",403,14,1.00,0
+1616,"1M-101","TKOUT0001",404,15,1.00,0
+1617,"1M-102","TKOUT0002",404,16,1.00,0
+1618,"4-Bar M.A.W.P.","TKOUT0003",404,17,1.00,0
+1619,"8.5 (Height)","TKOUT0004",404,18,1.00,0
+1620,"AAR 600","TKOUT0005",404,19,1.00,0
+1621,"Acid Wash Exterior","TKOUT0006",404,20,1.00,0
+1622,"Anchor","TKOUT0007",404,21,1.00,0
+1623,"Calibration chart - create & install","TKOUT0008",404,22,1.00,0
+1624,"Calibration chart - Install Eurotainer supplied ","TKOUT0009",404,23,1.00,0
+1625,"Complete unit # (Numbers & Background)","TKOUT0010",404,24,1.00,0
+1626,"Country Code","TKOUT0011",404,25,1.00,0
+1627,"CSC Plate - Replace","TKOUT0012",404,26,1.00,0
+1628,"CSC Plate - Resecure","TKOUT0013",404,27,1.00,0
+1629,"CTC Approved ","TKOUT0014",404,28,1.00,0
+1630,"Data Plate  - Replace (Fort Vale made)","TKOUT0015",404,29,1.00,0
+1631,"Data Plate  - Resecure","TKOUT0016",404,30,1.00,0
+1632,"Decal - Complete redecal (all decals & logos)","TKOUT0017",404,31,1.00,0
+1633,"Decal - Install all new decals ","TKOUT0018",404,32,1.00,0
+1634,"Lightning Bolt","TKOUT0019",404,33,1.00,0
+1635,"Misc. exterior charges - please include full description","TKOUT0020",404,34,1.00,0
+1636,"NO Forklift","TKOUT0021",404,35,1.00,0
+1637,"Placard holders - install new","TKOUT0022",404,36,1.00,0
+1638,"Placard holders - replace","TKOUT0023",404,37,1.00,0
+1639,"Product plate - Install","TKOUT0024",404,38,1.00,0
+1640,"Product plate - resecure","TKOUT0025",404,39,1.00,0
+1641,"Product plate - update","TKOUT0026",404,40,1.00,0
+1642,"Rear Weight Decal","TKOUT0027",404,41,1.00,0
+1643,"Remote Pull Decal","TKOUT0028",404,42,1.00,0
+1644,"Remove & replace all Eurotainer logos (Eurotainer Supplied)","TKOUT0029",404,43,1.00,0
+1645,"Remove placards & stencils","TKOUT0030",404,44,1.00,0
+1646,"Remove placards (4 stick on)","TKOUT0031",404,45,1.00,0
+1647,"Renew Eurotainer logo - Large","TKOUT0032",404,46,1.00,0
+1648,"Renew Eurotainer logo - Small","TKOUT0033",404,47,1.00,0
+1649,"Replace 2"" vinyl numbers & letters ea.","TKOUT0034",404,48,1.00,0
+1650,"Replace 4"" vinyl numbers & letters ea.","TKOUT0035",404,49,1.00,0
+1651,"Steam clean complete","TKOUT0036",404,50,1.00,0
+1652,"Steam clean valve/manway area only","TKOUT0037",404,51,1.00,0
+1653,"Misc. Painting charges - please include full description","PAINT0001",405,52,1.00,0
+1654,"Touch Up Paint on BARREL(by percentage 1 = 10%)","PAINT0002",405,53,1.00,0
+1655,"Touch Up Paint on FRAME (by percentage 1 = 10%)","PAINT0003",405,54,1.00,0
+1656,"Barrel removal & reinstallation (if required for frame refurb) (Bolted Frame)","REF0001",406,55,1.00,0
+1657,"Barrel removal & reinstallation (if required for frame refurb) (Welded Frame)","REF0002",406,56,1.00,0
+1658,"Blast & Paint barrel only-incl exterior wash frame","REF0003",406,57,1.00,0
+1659,"Complete cladding renewal","CLD0001",406,58,1.00,0
+1660,"Complete renovation (frame refurb & cladding)  IMO1","REN0001",406,59,1.00,0
+1661,"IMO1 Blast & Paint Frame-incl all new decals & exterior wash","REN0002",406,60,1.00,0
+1662,"IMO5 (ANF/CKT)Blast & Paint Frame & Barrel -incl all new decals & exterior wash","REN0003",406,61,1.00,0
+1663,"IMO5 Blast & Paint Frame & Barrel -incl all new decals & exterior wash","REN0004",406,62,1.00,0
+1664,"Misc Cladding renewal charge - please include full description","CLD0002",406,63,1.00,0
+1665,"Misc Refurb charge - please include full description","REF0004",406,64,1.00,0
+1666,"Misc Renovation charge - please include full description","REN0005",406,65,1.00,0
+1667,"Corner Castings replace","STRUC0001",407,66,1.00,0
+1668,"Corner Post 6""X6"" Insert (per depot manual) 1 foot","STRUC0002",407,67,1.00,0
+1669,"Corner Post 6""X6"" Insert - Each additional foot","STRUC0003",407,68,1.00,0
+1670,"Corner Post Replace - Brenner","STRUC0004",407,69,1.00,0
+1671,"Corner Post Replace - BSLT","STRUC0005",407,70,1.00,0
+1672,"Corner Post Replace - CIMC (Full Frame)","STRUC0006",407,71,1.00,0
+1673,"Corner Post Replace - Consani","STRUC0007",407,72,1.00,0
+1674,"Corner Post Replace - Containering","STRUC0008",407,73,1.00,0
+1675,"Corner Post Replace - Fruehauf","STRUC0009",407,74,1.00,0
+1676,"Corner Post Replace - UBH","STRUC0010",407,75,1.00,0
+1677,"Corner Post Replace - Van Hool","STRUC0011",407,76,1.00,0
+1678,"Corner Post Replace - Welfit Oddy","STRUC0012",407,77,1.00,0
+1679,"Crack in welds or frame per 6"" (2 = 1')","STRUC0013",407,78,1.00,0
+1680,"Crossmember 4X4 Replace-Brenner (Bttm)","STRUC0014",407,79,1.00,0
+1681,"Crossmember 4X4 Replace-Brenner (Top)","STRUC0015",407,80,1.00,0
+1682,"Crossmember 4X4 Replace-BSLT","STRUC0016",407,81,1.00,0
+1683,"Crossmember 4X4 Replace-CIMC (Full frame)","STRUC0017",407,82,1.00,0
+1684,"Crossmember 4X4 Replace-Consani","STRUC0018",407,83,1.00,0
+1685,"Crossmember 4X4 Replace-Containering","STRUC0019",407,84,1.00,0
+1686,"Crossmember 4X4 Replace-Fruehauf","STRUC0020",407,85,1.00,0
+1687,"Crossmember 4X4 Replace-UBH","STRUC0021",407,86,1.00,0
+1688,"Crossmember 4X4 Replace-Van Hool","STRUC0022",407,87,1.00,0
+1689,"Crossmember 4X4 Replace-Welfit Oddy","STRUC0023",407,88,1.00,0
+1690,"Crossmember 4X4 Section 1 foot","STRUC0024",407,89,1.00,0
+1691,"Crossmember 4X4 Section (each additional foot)","STRUC0025",407,90,1.00,0
+1692,"Gussett plate Replace Complete   ","STRUC0026",407,91,1.00,0
+1693,"Gussett plate Straighten","STRUC0027",407,92,1.00,0
+1694,"Header - Top - Front/ Rear 4X4 Insert 1 foot ","STRUC0028",407,93,1.00,0
+1695,"Header - Top - Front/ Rear 4X4 Insert (each additional foot) ","STRUC0029",407,94,1.00,0
+1696,"Header - Top - Front/ Rear 4X4 Section 1 foot ","STRUC0030",407,95,1.00,0
+1697,"Header - Top - Front/ Rear 4X4 Section (each additional foot) ","STRUC0031",407,96,1.00,0
+1698,"Header - Top - Front/ Rear Replace - Brenner ","STRUC0032",407,97,1.00,0
+1699,"Header - Top - Front/ Rear Replace - BSLT","STRUC0033",407,98,1.00,0
+1700,"Header - Top - Front/ Rear Replace - CIMC","STRUC0034",407,99,1.00,0
+1701,"Header - Top - Front/ Rear Replace - Consani","STRUC0035",407,100,1.00,0
+1702,"Header - Top - Front/ Rear Replace - Containering","STRUC0036",407,101,1.00,0
+1703,"Header - Top - Front/ Rear Replace - Fruehauf","STRUC0037",407,102,1.00,0
+1704,"Header - Top - Front/ Rear Replace - UBH","STRUC0038",407,103,1.00,0
+1705,"Header - Top - Front/ Rear Replace - Van Hool","STRUC0039",407,104,1.00,0
+1706,"Header - Top - Front/ Rear Replace - Welfit Oddy","STRUC0040",407,105,1.00,0
+1707,"Ladder Fabricate","STRUC0041",407,106,1.00,0
+1708,"Ladder Rung - Replace ea","STRUC0042",407,107,1.00,0
+1709,"Misc Frame charge - please include full description","STRUC0043",407,108,1.00,0
+1710,"Modify to for installation of fusible link (convert from link type to pull cable)","STRUC0044",407,109,1.00,0
+1711,"Nuts & bolts - renew","STRUC0045",407,110,1.00,0
+1712,"Saddle plate Replace Complete ea","STRUC0046",407,111,1.00,0
+1713,"Saddle plates Insert 1'X1'","STRUC0047",407,112,1.00,0
+1714,"Side Diagonal Brace - Brenner","STRUC0048",407,113,1.00,0
+1715,"Side Diagonal Brace - BSLT","STRUC0049",407,114,1.00,0
+1716,"Side Diagonal Brace - CIMC (full frame) (Short 3'x5"")","STRUC0050",407,115,1.00,0
+1717,"Side Diagonal Brace - Consani (top - including cladding flashing)","STRUC0051",407,116,1.00,0
+1718,"Side Diagonal Brace - Fruehauf (including bottom mod attachment)","STRUC0052",407,117,1.00,0
+1719,"Side Diagonal Brace - UBH (including cladding flashing)","STRUC0053",407,118,1.00,0
+1720,"Side Diagonal Brace 4""x2"" Section 1 foot","STRUC0054",407,119,1.00,0
+1721,"Side Diagonal Brace 4""x2"" Section (each additional foot)","STRUC0055",407,120,1.00,0
+1722,"Side rail - Bottom 6X4 w/o saddle plates Insert 1 foot ","STRUC0056",407,121,1.00,0
+1723,"Side rail - Bottom 6X4 w/o saddle plates Insert each additional foot ","STRUC0057",407,122,1.00,0
+1724,"Side rail - Bottom 6X4 w/o saddle plates Replace Complete - Brenner","STRUC0058",407,123,1.00,0
+1725,"Side rail - Bottom 6X4 w/o saddle plates Replace Complete - Consani","STRUC0059",407,124,1.00,0
+1726,"Side rail - Bottom 6X4 w/o saddle plates Replace Complete - Containering","STRUC0060",407,125,1.00,0
+1727,"Side rail - Bottom 6X4 w/o saddle plates Section 1 foot ","STRUC0061",407,126,1.00,0
+1728,"Side rail - Bottom 6X4 w/o saddle plates (each additional foot) ","STRUC0062",407,127,1.00,0
+1729,"Side rail - Bottom 6X4 with saddle plates Insert 1 foot (under saddle plate) ","STRUC0063",407,128,1.00,0
+1730,"Side rail - Bottom 6X4 with saddle plates Replace ","STRUC0064",407,129,1.00,0
+1731,"Side rail - Bottom 6X4 with saddle plates Section 1 foot (under saddle plate) ","STRUC0065",407,130,1.00,0
+1732,"Side rail - Bottom 6X4 AFR  Section 1 foot (under wing plate)","STRUC0066",407,131,1.00,0
+1733,"Side rail - Bottom 6X4 AFR  Section 2 foot (under wing plate)","STRUC0067",407,132,1.00,0
+1734,"Side rail - Bottom 6X4 AFR  Section 3 foot (under wing plate)","STRUC0068",407,133,1.00,0
+1735,"Side rail - Bottom 6X4 AFR  Replace","STRUC0069",407,134,1.00,0
+1736,"Side rail - Top - Brenner","STRUC0070",407,135,1.00,0
+1737,"Side rail - Top - BSLT","STRUC0071",407,136,1.00,0
+1738,"Side rail - Top - CIMC (Full Frame)","STRUC0072",407,137,1.00,0
+1739,"Side rail - Top - Containering","STRUC0073",407,138,1.00,0
+1740,"Side rail - Top - Fruehauf","STRUC0074",407,139,1.00,0
+1741,"Side rail - Top - Van Hool","STRUC0075",407,140,1.00,0
+1742,"Side rail - Top - Welfit Oddy","STRUC0076",407,141,1.00,0
+1743,"Side rail - Top Insert two sides 1 foot ","STRUC0077",407,142,1.00,0
+1744,"Side rail - Top Insert two sides 2 foot ","STRUC0078",407,143,1.00,0
+1745,"Side rail - Top Insert two sides 3 foot ","STRUC0079",407,144,1.00,0
+1746,"Side rail - Top Section 1 foot - 1.5 hrs","STRUC0080",407,145,1.00,0
+1747,"Side rail - Top Section 1 foot - 1.75 hrs","STRUC0081",407,146,1.00,0
+1748,"Side rail - Top Section 1 foot - 2 hrs","STRUC0082",407,147,1.00,0
+1749,"Side rail - Top Section 1 foot - 2.25 hrs","STRUC0083",407,148,1.00,0
+1750,"Side rail - Top Section 1 foot - 2.75 hrs","STRUC0084",407,149,1.00,0
+1751,"Sill - Bottom - Front/ Rear Replace - CIMC (Full Frame)","STRUC0085",407,150,1.00,0
+1752,"Sill - Bottom - Front/ Rear Replace - Consani","STRUC0086",407,151,1.00,0
+1753,"Sill - Bottom - Front/ Rear Replace - Containering","STRUC0087",407,152,1.00,0
+1754,"Sill - Bottom - Front Replace - Fruehauf","STRUC0088",407,153,1.00,0
+1755,"Sill - Bottom - Rear Replace - Fruehauf","STRUC0089",407,154,1.00,0
+1756,"Sill - Bottom - Front Replace - UBH","STRUC0090",407,155,1.00,0
+1757,"Sill - Bottom - Rear Replace - UBH (includes valve cut out area / support)","STRUC0091",407,156,1.00,0
+1758,"Sill - Bottom - Front/ Rear Replace - Van Hool","STRUC0092",407,157,1.00,0
+1759,"Sill - Bottom - Front Replace - Welfit Oddy","STRUC0093",407,158,1.00,0
+1760,"Sill - Bottom - Rear Replace - Welfit Oddy - (includes cut out plate area)","STRUC0094",407,159,1.00,0
+1761,"Sun shield - renew complete","STRUC0095",407,160,1.00,0
+1762,"Sun shield - renew nuts & bots","STRUC0096",407,161,1.00,0
+1763,"Sun shield - renew panel","STRUC0097",407,162,1.00,0
+1764,"Sun shield - straighten & weld per section","STRUC0098",407,163,1.00,0
+1765,"Walkway - Remove & reinstall for repairs under walkway - (fastners additional)","STRUC0099",407,164,1.00,0
+1766,"Walkway - Str & Weld 1'-2'","STRUC0100",407,165,1.00,0
+1767,"Walkway - Str & Weld 3'-4'","STRUC0101",407,166,1.00,0
+1768,"Walkway fastener (bolt, nylock nut, 2 washers all S.S)  per set","STRUC0102",407,167,1.00,0
+1769,"Walkway section / replacement 3 foot","STRUC0103",407,168,1.00,0
+1770,"Walkway section / replacement 6 foot","STRUC0104",407,169,1.00,0
+1771,"Walkway section / replacement 9 foot","STRUC0105",407,170,1.00,0
+1772,"Walkway section / replacement 20 foot (Full Length)","STRUC0106",407,171,1.00,0
+1773,"Wing Plate - Renew each - (includes cladding)","STRUC0107",407,172,1.00,0
+1774,"ALU overlay patch incl TIR rivets 1'X1'","RPCLA0001",408,173,1.00,0
+1775,"ALU overlay patch incl TIR rivets 1'X2'","RPCLA0002",408,174,1.00,0
+1776,"ALU overlay patch incl TIR rivets 1'X3'","RPCLA0003",408,175,1.00,0
+1777,"ALU overlay patch incl TIR rivets 1'X4'","RPCLA0004",408,176,1.00,0
+1778,"ALU overlay patch incl TIR rivets 2'X2'","RPCLA0005",408,177,1.00,0
+1779,"ALU overlay patch incl TIR rivets 2'X3'","RPCLA0006",408,178,1.00,0
+1780,"ALU overlay patch incl TIR rivets 2'X4'","RPCLA0007",408,179,1.00,0
+1781,"ALU overlay patch incl TIR rivets 2'X5'","RPCLA0008",408,180,1.00,0
+1782,"ALU overlay patch incl TIR rivets 2'X6'","RPCLA0009",408,181,1.00,0
+1783,"ALU overlay patch incl TIR rivets 2'X7'","RPCLA0010",408,182,1.00,0
+1784,"ALU overlay patch incl TIR rivets 2'X8'","RPCLA0011",408,183,1.00,0
+1785,"ALU overlay patch incl TIR rivets 3'X3'","RPCLA0012",408,184,1.00,0
+1786,"ALU overlay patch incl TIR rivets 3'X4'","RPCLA0013",408,185,1.00,0
+1787,"ALU overlay patch incl TIR rivets 3'X5'","RPCLA0014",408,186,1.00,0
+1788,"ALU overlay patch incl TIR rivets 3'X6'","RPCLA0015",408,187,1.00,0
+1789,"ALU overlay patch incl TIR rivets 3'X7'","RPCLA0016",408,188,1.00,0
+1790,"ALU overlay patch incl TIR rivets 3'X8'","RPCLA0017",408,189,1.00,0
+1791,"ALU overlay patch incl TIR rivets 4'X4' ","RPCLA0018",408,190,1.00,0
+1792,"ALU overlay patch incl TIR rivets 4'X5'","RPCLA0019",408,191,1.00,0
+1793,"ALU overlay patch incl TIR rivets 4'X6'","RPCLA0020",408,192,1.00,0
+1794,"ALU overlay patch incl TIR rivets 4'X7'","RPCLA0021",408,193,1.00,0
+1795,"ALU overlay patch incl TIR rivets 4'X8'","RPCLA0022",408,194,1.00,0
+1796,"ALU overlay patch incl TIR rivets 6""X1'","RPCLA0023",408,195,1.00,0
+1797,"ALU overlay patch incl TIR rivets 6""x6""","RPCLA0024",408,196,1.00,0
+1798,"ALU patch around wing plate (ea wing plate)","RPCLA0025",408,197,1.00,0
+1799,"Head Replacement","RPCLA0026",408,198,1.00,0
+1800,"Misc Cladding charge - please include full description","RPCLA0027",408,199,1.00,0
+1801,"Replace full panel","RPCLA0028",408,200,1.00,0
+1802,"Replace full panel 60"" wide","RPCLA0029",408,201,1.00,0
+1803,"S/S strap (3"") renew (full straps only) per foot","RPCLA0030",408,202,1.00,0
+1804,"Blank flange - 1 1/2"" S.S. ","ACCES0001",409,203,1.00,0
+1805,"Blank flange - 1"" S.S.","ACCES0002",409,204,1.00,0
+1806,"Blank flange - 2"" S.S. ","ACCES0003",409,205,1.00,0
+1807,"Blank flange - 3"" S.S. (FV 368/8010)","ACCES0004",409,206,1.00,0
+1808,"Blank flange - 3/4"" S.S.","ACCES0005",409,207,1.00,0
+1809,"Blank gaskets - Misc.","ACCES0006",409,208,1.00,0
+1810,"Cap - 1 1/2"" Cap Gasket - Teflon","ACCES0007",409,209,1.00,0
+1811,"Cap - 1 1/2"" S.S. Dust Cap w/cable","ACCES0008",409,210,1.00,0
+1812,"Cap - 1"" Cap Gasket - Teflon","ACCES0009",409,211,1.00,0
+1813,"Cap - 1"" S.S. Dust Cap w/cable","ACCES0010",409,212,1.00,0
+1814,"Cap - 2"" Cap Gasket - Teflon","ACCES0011",409,213,1.00,0
+1815,"Cap - 2"" S.S. Dust Cap w/cable","ACCES0012",409,214,1.00,0
+1816,"Cap - 3"" Cap Gasket - Teflon","ACCES0013",409,215,1.00,0
+1817,"Cap - 3"" S.S. Dust Cap w/cable","ACCES0014",409,216,1.00,0
+1818,"Cap - 3/4"" Cap Gasket - Teflon","ACCES0015",409,217,1.00,0
+1819,"Cap - 3/4"" S.S. Dust Cap w/cable","ACCES0016",409,218,1.00,0
+1820,"Cap - Resecure lanyard","ACCES0017",409,219,1.00,0
+1821,"Dipstick - Angle type renew","ACCES0018",409,220,1.00,0
+1822,"Dipstick - Flat type renew","ACCES0019",409,221,1.00,0
+1823,"Dipstick bracket renew","ACCES0020",409,222,1.00,0
+1824,"Dipstick- straighten","ACCES0021",409,223,1.00,0
+1825,"Document holder - drill 5mm drainhole","ACCES0022",409,224,1.00,0
+1826,"Document holder renew","ACCES0023",409,225,1.00,0
+1827,"Document holder resecure","ACCES0024",409,226,1.00,0
+1828,"Fusible link - Install (w/o modifications) (depot supplied)","ACCES0025",409,227,1.00,0
+1829,"Fusible link - Install (w/o modifications) (Eurotainer supplied)","ACCES0026",409,228,1.00,0
+1830,"Hinge - straighten & weld","ACCES0027",409,229,1.00,0
+1831,"Hinge - straighten only","ACCES0028",409,230,1.00,0
+1832,"J-Bolt assembly BSL & Perollo #12 13 28 60 (F.V.) Renew","ACCES0029",409,231,1.00,0
+1833,"Manlid gasket - Gylon replace","ACCES0030",409,232,1.00,0
+1834,"Manlid gasket - Misc. - please include full description","ACCES0031",409,233,1.00,0
+1835,"Manlid gasket - PTFE Rope Gasket replace","ACCES0032",409,234,1.00,0
+1836,"Manlid gasket - Solid Teflon replace","ACCES0033",409,235,1.00,0
+1837,"Manlid gasket - Spiral Wound replace","ACCES0034",409,236,1.00,0
+1838,"Manlid gasket - Sweet White Rubber (Hypalon) replace","ACCES0035",409,237,1.00,0
+1839,"Misc accessory charge - please include full description","ACCES0036",409,238,1.00,0
+1840,"Mount gaskets - Misc.","ACCES0037",409,239,1.00,0
+1841,"Outlet flange - 3"" BSP Threaded S.S.","ACCES0038",409,240,1.00,0
+1842,"Outlet flange - 3"" Flange x 2""-A Fitting (Camlock) S.S.","ACCES0039",409,241,1.00,0
+1843,"Outlet flange - 3"" Flange x 3""-A Fitting (Camlock) S.S.","ACCES0040",409,242,1.00,0
+1844,"Outlet flange - 3"" NPT Threaded S.S.","ACCES0041",409,243,1.00,0
+1845,"Outlet flange - 1.5"" S.S. Flange x 1 1/2"" BSP","ACCES0042",409,244,1.00,0
+1846,"Outlet flange - 2"" S.S. Flange x 1"" BSP","ACCES0043",409,245,1.00,0
+1847,"Outlet flange - 3"" S.S. Flange x 2"" BSP","ACCES0044",409,246,1.00,0
+1848,"Outlet flange - 3"" S.S. Flange x 3/4"" BSP","ACCES0045",409,247,1.00,0
+1849,"Remote trip - renew cable","ACCES0046",409,248,1.00,0
+1850,"Remote trip - resecure cable","ACCES0047",409,249,1.00,0
+1851,"Swingbolt assembly F.V. #495/1060 Renew","ACCES0048",409,250,1.00,0
+1852,"Swingbolt nut - free & ease  (each)","ACCES0049",409,251,1.00,0
+1853,"Swingbolt pivot pin x 6 Resecure","ACCES0050",409,252,1.00,0
+1854,"Syphon tube (renew with Eurotainer furnished tube)","ACCES0051",409,253,1.00,0
+1855,"Syphon tube clean (includes new gasket)","ACCES0052",409,254,1.00,0
+1856,"Syphon tube renew (fabricate & fit)","ACCES0053",409,255,1.00,0
+1857,"Thermometer - Digital - replace","ACCES0054",409,256,1.00,0
+1858,"Thermometer - Flush mount - replace","ACCES0055",409,257,1.00,0
+1859,"Thermometer - Threaded w/flashing - replace","ACCES0056",409,258,1.00,0
+1860,"Thermometer - Threaded w/no flashing - replace","ACCES0057",409,259,1.00,0
+1861,"TIR seal replace ","ACCES0058",409,260,1.00,0
+1862,"Top outlet blank bolts x 4 renew (stainless steel)","ACCES0059",409,261,1.00,0
+1863,"Top outlet blank gasket renew CAF envelope PTFE","ACCES0060",409,262,1.00,0
+1864,"Top outlet blank plate renew","ACCES0061",409,263,1.00,0
+1865,"Airline Valve - 1 1/2 threaded air valve renew","VALVE0001",410,264,1.00,0
+1866,"Airline Valve - 3/4"" Air Valve S.S.","VALVE0002",410,265,1.00,0
+1867,"Airline Valve - Fort Vale - refurbish","VALVE0003",410,266,1.00,0
+1868,"Bursting disc - Misc - please include full description","RDISC0001",410,267,1.00,0
+1869,"Bursting disc replacement gasket (when removing disc)","RDISC0002",410,268,1.00,0
+1870,"Bursting discs - 10"" (peroxide tank)","RDISC0003",410,269,1.00,0
+1871,"Bursting discs - 3"" (18.5 bar)","RDISC0004",410,270,1.00,0
+1872,"Bursting discs - 3"" (22 bar)","RDISC0005",410,271,1.00,0
+1873,"Bursting discs - 3"" (27.5 bar)","RDISC0006",410,272,1.00,0
+1874,"Bursting discs - 3"" (34.5 bar)","RDISC0007",410,273,1.00,0
+1875,"Bursting discs 65mm (3.75 & 4.4 Bar)","RDISC0008",410,274,1.00,0
+1876,"Blacko Ball Valve 3"" - refurbish 371/00SK","VALVE0004",410,275,1.00,0
+1877,"Blacko Ball Valve 3"" - remove, clean & reinstall","VALVE0005",410,276,1.00,0
+1878,"Butterfly valve - clean & replace seat","VALVE0006",410,277,1.00,0
+1879,"Butterfly valve - closure plate seal (clamped) - remove & replace ","VALVE0007",410,278,1.00,0
+1880,"Butterfly valve - closure plate seal (flanged) - remove & replace ","VALVE0008",410,279,1.00,0
+1881,"Butterfly valve  Flanged renew","VALVE0009",410,280,1.00,0
+1882,"Butterfly valve - new mount gaskets installed when seals changed","VALVE0010",410,281,1.00,0
+1883,"Butterfly valve - valve shaft w/seals & disc - remove & replace ","VALVE0011",410,282,1.00,0
+1884,"Discharge valve - External liquid valve (remove & reinstall - rebuilt @ FV)","VALVE0012",410,283,1.00,0
+1885,"Discharge valve - External vapor valve (remove & reinstall - rebuilt @ FV)","VALVE0013",410,284,1.00,0
+1886,"Discharge valve - Fisher external liquid - rebuild","VALVE0014",410,285,1.00,0
+1887,"Discharge valve - Fisher external vapor - rebuild","VALVE0015",410,286,1.00,0
+1888,"Discharge valve - Fisher internal liquid - rebuild","VALVE0016",410,287,1.00,0
+1889,"Discharge valve - Fisher internal vapor - rebuild","VALVE0017",410,288,1.00,0
+1890,"Discharge valve - Fort Vale external liquid - rebuild","VALVE0018",410,289,1.00,0
+1891,"Discharge valve - Fort Vale external vapor - rebuild","VALVE0019",410,290,1.00,0
+1892,"Discharge valve - Fort Vale internal liquid - rebuild","VALVE0020",410,291,1.00,0
+1893,"Discharge valve - Fort Vale internal vapor - rebuild","VALVE0021",410,292,1.00,0
+1894,"Discharge valve - Internal liquid valve (remove & reinstall - rebuilt @ FV)","VALVE0022",410,293,1.00,0
+1895,"Discharge valve - Internal vapor valve (remove & reinstall - rebuilt @ FV)","VALVE0023",410,294,1.00,0
+1896,"Discharge valve - Mecathermic external liquid - rebuild","VALVE0024",410,295,1.00,0
+1897,"Discharge valve - Mecathermic external vapor - rebuild","VALVE0025",410,296,1.00,0
+1898,"Discharge valve - Mecathermic internal liquid - rebuild","VALVE0026",410,297,1.00,0
+1899,"Discharge valve - Mecathermic internal vapor - rebuild","VALVE0027",410,298,1.00,0
+1900,"Discharge valve - Paint valves (each) (includes blasting exterior in cabinet)","VALVE0028",410,299,1.00,0
+1901,"Foot & Butterfly valves - remove, clean, refurbish, & reinstall","VALVE0029",410,300,1.00,0
+1902,"Footvalve - Fort Vale - renew o-ring","VALVE0030",410,301,1.00,0
+1903,"Footvalve - gasket - valve to tank renew (without valve work)","VALVE0031",410,302,1.00,0
+1904,"Footvalve - Perolo - renew o-ring","VALVE0032",410,303,1.00,0
+1905,"Footvalve - replace handle w/washer & screw (FV 0645-0557-0552)","VALVE0033",410,304,1.00,0
+1906,"Footvalve - shaft seals only renew (FV 826-00SK)","VALVE0034",410,305,1.00,0
+1907,"Footvalve - shaft w/seals renew (FV 821-0010S)","VALVE0035",410,306,1.00,0
+1908,"Gauge - remove & plug","SRV0001",410,307,1.00,0
+1909,"Gauges S.S. liquid filled (0-6 bar, reads in bar & PSI)","SRV0002",410,308,1.00,0
+1910,"Gauges S.S. liquid filled (100-600PSI)","SRV0003",410,309,1.00,0
+1911,"Misc rupture disc - please include full description","RDISC0009",410,310,1.00,0
+1912,"Misc SRV charge - please include full description","SRV0004",410,311,1.00,0
+1913,"Misc valve charge - please include full description","VALVE0036",410,312,1.00,0
+1914,"SRV - Fisher - rebuild","SRV0005",410,313,1.00,0
+1915,"SRV - flame screens - replace","SRV0006",410,314,1.00,0
+1916,"SRV - Fort Vale IMO5 - rebuild","SRV0007",410,315,1.00,0
+1917,"SRV - Ft Vale - Reburbishment (complete seal change)","SRV0008",410,316,1.00,0
+1918,"SRV - IMO5 per valve (remove & reinstall - rebuilt @ FV)","SRV0009",410,317,1.00,0
+1919,"SRV - Mecathermic - rebuild","SRV0010",410,318,1.00,0
+1920,"SRV - mount gaskets - spiral wound - replace","SRV0011",410,319,1.00,0
+1921,"SRV - mount gaskets - teflon - replace","SRV0012",410,320,1.00,0
+1922,"SRV - Perollo - Refurbishment (complete seal change)","SRV0013",410,321,1.00,0
+1923,"SRV - rain cap - fill with antifreeze - IMO5","SRV0014",410,322,1.00,0
+1924,"SRV - rain cap - replace (Cap & breakaway washer)- T50 Gas Tank","SRV0015",410,323,1.00,0
+1925,"SRV - Remove & clean valve each - T11-T12 Liquid Tank","SRV0016",410,324,1.00,0
+1926,"SRV - Replacement Fort Vale T50 Gas Tank","SRV0017",410,325,1.00,0
+1927,"SRV - Replacement Fort Vale T11-T12  Liquid Tank","SRV0018",410,326,1.00,0
+1928,"Tir wire seal all valve mounting bolts","VALVE0037",410,327,1.00,0
+1929,"Bottom blank - intall welded insert  (hydro test due after work performed)","TKIN0001",411,328,1.00,0
+1930,"Bottom blank - remove welded insert (hydro test due after work performed)","TKIN0002",411,329,1.00,0
+1931,"Buffing - due to staining - 100%","DISCO0001",411,330,1.00,0
+1932,"Deodorize","TKIN0003",411,331,1.00,0
+1933,"Dye check after welding & buffing (Est. per 5 sq/ft area)(Non Chlorinated)","TKIN0004",411,332,1.00,0
+1934,"Misc internal charge - please include full description","TKIN0005",411,333,1.00,0
+1935,"Nitrogen blanket","TKIN0006",411,334,1.00,0
+1936,"Nitrogen purge -40 dew point","TKIN0007",411,335,1.00,0
+1937,"Passivation of complete interior","PNP0001",411,336,1.00,0
+1938,"Pit repair - Buff  after repairs - per sq foot","CORR0002",411,337,1.00,0
+1939,"Pit repair - Weld - per pit (0-30 pits)","CORR0003",411,338,1.00,0
+1940,"Pit repair - Weld - per pit (31 + pits)","CORR0004",411,339,1.00,0
+1941,"UT Test after any internal work/repairs","TKIN0008",411,340,1.00,0
+1942,"White Blast Interior to SA 2.5 (No Baffles)","TKIN0009",411,341,1.00,0
+1943,"White Blast Interior to SA 2.5 (With Baffles)","TKIN0010",411,342,1.00,0
+1944,"Wipe interior of water","TKIN0011",411,343,1.00,0
+1945,"Wipe interior of water w/ baffles","TKIN0012",411,344,1.00,0
+1946,"2.5 year statutory test - Liquid","AIR0001",412,345,1.00,0
+1947,"2.5 year statutory test - Liquid (with bolt down manlid)","AIR0002",412,346,1.00,0
+1948,"2.5 year statutory test - Gas","AIR0003",412,347,1.00,0
+1949,"5 year statutory / hydro test - Liquid","HYD0001",412,348,1.00,0
+1950,"5 year statutory / hydro test - Liquid (with bolt down manlid)","HYD0002",412,349,1.00,0
+1951,"5 year statutory / hydro test - Gas (all valves to be rebuilt)","HYD0003",412,350,1.00,0
+1952,"Remove location / address decal","TKOUT0038",404,52,1.00,0

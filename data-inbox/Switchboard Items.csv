@@ -1,0 +1,13 @@
+1,0,"Main Switchboard",,"Default"
+1,1,"Correct Estimates with Exceptions",3,"Estimates_Form"
+1,2,"Search Estimates",3,"SearchEstimates_Form"
+1,3,"Import New Estimates",3,"Importer_Form"
+1,4,"Generate Standard Reports",3,"SearchEstimates_Form"
+1,5,"Edit Administrative Options",1,"2"
+1,6,"Exit",6,""
+2,0,"Administrative Options",0,
+2,1,"Add/Edit Customers",2,"Customers"
+2,2,"Edit Depots and Tariffs",3,"DepotCompanies_Form"
+2,3,"Edit Tariff Items and Codes",3,"TariffSections_Form"
+2,4,"Edit Comparative Pricing",3,"PricesComparative_Form"
+2,5,"Return to Main Menu",1,"1"

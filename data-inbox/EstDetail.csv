@@ -1,0 +1,150 @@
+378,25,"TKOUT0006","Other Tank Repairs Outside - Sunshield repairs",,,,,0.00,0,0,0,0.00,0,1.00,,
+379,25,"CORR0001","Pitting - Welding pits inside tank shell (per pit)",0.25,$9.00,$1.25,$0.00,0.00,0,0,0,0.00,0,2.00,,
+380,25,"ACCES0010","Other Accessories - Swingbolt pivot pin x 6 to tighten",0.00,$0.00,$0.00,$0.00,0.00,0,0,0,0.00,0,1.00,,
+381,25,"ACCES0035","Other Accessories - Top Outlet Blank - Gasket renew CAF envelope PTFE",0.00,$0.00,$0.00,$0.00,0.00,0,0,0,0.00,0,1.00,,
+382,25,"STRUCT0072","Frame - Top Header (General) - Complete Replacement - Containering",3.75,$135.00,$90.52,$0.00,0.00,-1,0,0,0.00,0,1.00,,
+384,25,"STRUCT9999","Frame - Miscellaneous (Bear Kicked It)",2.00,$72.00,$23.00,$0.00,0.00,1,1,0,0.00,0,1.00,,
+385,26,"STRUCT0025","Frame - Bottom Side Rails 6"" X 4""(Without Saddle Plates)(General) - Complete Replacement - Brenner ",6.25,$225.00,$346.55,$0.00,0.50,-1,0,0,0.25,0,1.00,"1",
+386,26,"STRUCT0026","Frame - Bottom Side Rails 6"" X 4""(Without Saddle Plates)(General) - Complete Replacement - Consani",10.25,$369.00,$346.55,$0.00,1.00,-1,0,0,0.00,0,1.00,"2",
+387,26,"STRUCT0056","Frame - Side Diagonal Braces 4"" X 2"" - Section Full Profile (General) - 2 ft",1.50,$54.00,$20.38,$0.00,0.00,-1,0,0,0.00,0,1.00,"3",
+388,28,"ISW0002","Inbound Systematic Works - Pressure Check Shell & Valves for Estimate",1.00,$36.00,$0.00,$0.00,0.00,-1,0,0,0.00,0,1.00,,
+389,28,"ISW0003","Inbound Systematic Works - Pressure Check Steam System for Estimtate",0.50,$18.00,$0.00,$0.00,0.00,-1,0,0,0.00,0,1.00,,
+390,28,"ACCES0004","Other Accessories - Swingbolt Assy - BSL & Perollo J Bolt Type # 12 13 28 60",0.25,$9.00,$106.17,$0.00,0.00,0,0,0,0.00,0,1.00,"MISSING",
+391,28,"RPCLA0074","Cladding Repairs - AAR 600",0.25,$9.00,$2.40,$0.00,0.00,-1,0,0,0.00,0,1.00,"MISSING",
+392,28,"RPCLA0069","Cladding Repairs - Rear Weight Decal",0.50,$18.00,$26.75,$0.00,0.00,-1,0,0,0.00,0,1.00,"FADED",
+393,28,"TKOUT0004","Other Tank Repairs Outside - Remove Placards (4x Stick On Placards) ",0.50,$18.00,$5.32,$0.00,0.00,-1,0,0,0.00,0,1.00,,
+394,28,"STRUCT0013","Frame - Crossmembers 4"" X 4""(General) - Complete Replacement - Brenner (Bottom)",2.25,$81.00,$90.52,$0.00,0.00,-1,0,0,0.00,0,1.00,"CORR",
+395,28,"STRUCT0061","Frame - Side Diagonal Braces 4"" X 2"" - Corner Castings (Each)",4.75,$171.00,$64.43,$0.00,0.00,-1,0,0,0.00,0,1.00,"BENT",
+396,28,"VALVE0023","Valve Repairs / Replacement - Top Outlet Valve - Butterfly valve Flanged - Renew",0.00,$0.00,$0.00,$0.00,0.00,0,0,0,0.00,0,1.00,"LEAKING / CORR",
+397,28,"CORR0001","Pitting - Welding pits inside tank shell (per pit)",0.25,$9.00,$1.25,$0.00,0.00,0,0,0,0.00,0,20.00,,
+398,28,"ACCES0037","Other Accessories - Install Fusible Link",0.50,$18.00,$5.32,$0.00,0.00,-1,0,0,0.00,0,1.00,"MISSING",
+399,28,"ACCES0001","Other Accessories - Replace Manway Gasket - PTFE Rope Gasket",0.50,$18.00,$11.58,$0.00,0.00,0,0,0,0.00,0,1.00,"CONTAMINATED",
+400,28,"RPCLA0015","Cladding Repairs - Patches - GRP - 3' x 4'",3.00,$108.00,$100.79,$0.00,0.00,0,0,0,0.00,0,1.00,"HOLED",
+401,28,"RPCLA0061","Cladding Repairs - S/S Strap (3"") Renew (Per Foot)",0.00,$0.00,$0.00,$0.00,0.00,0,0,0,0.00,0,1.00,"MISSING",
+402,29,"ISW0002","Inbound Systematic Works - Pressure Check Shell & Valves for Estimate",0.00,$0.00,$0.00,$0.00,1.00,0,0,0,0.00,0,1.00,,
+403,29,"ISW0003","Inbound Systematic Works - Pressure Check Steam System for Estimtate",0.00,$0.00,$0.00,$0.00,1.00,0,0,0,0.00,0,1.00,,
+404,29,"ISW0001","Inbound Systematic Works - UT Test Shell - (Part of Estimating Procedure)",0.00,$0.00,$0.00,$45.00,1.00,-1,0,0,0.00,0,1.00,,
+405,29,"HYD0001","Hydro Test - 5 Year Periodic Test - Liquid",6.00,$216.00,$31.00,$0.00,1.00,-1,0,0,0.00,0,1.00,,
+406,29,"STRUCT0077","Frame - Catwalk - Straighten & Weld (Remove & Reinstall) - (For Repairs Under Walkway) 1 - 2 ft",1.00,$36.00,$3.50,$0.00,0.00,-1,0,0,1.00,0,1.00,,
+407,29,"STRUCT0080","Frame - Catwalk - Renew Mount Brackets (Ea)",0.50,$18.00,$4.33,$0.00,0.25,-1,0,0,0.50,0,1.00,,
+408,29,"STRUCT0055","Frame - Side Diagonal Braces 4"" X 2"" - Section Full Profile (General) - 1 ft",1.50,$54.00,$13.49,$0.00,0.00,-1,0,0,0.00,0,1.00,,
+409,29,"STRUCT0044","Frame - Top Side Rail (General) - Section (Full Profile) - 1 ft",1.50,$54.00,$17.89,$0.00,0.00,-1,0,0,0.00,0,1.00,,
+410,29,"SRV0009","Safety Relief Valves - Remove & Clean P.V. Valves 2x - (Remove - Strip - Clean - Recalibrate)",1.50,$54.00,$4.95,$0.00,0.00,-1,0,0,0.00,0,1.00,,
+411,29,"ACCES0022","Other Accessories - Dust Caps with Chains  - 2"" Bsp S.S.",0.25,$9.00,$19.10,$0.00,0.00,-1,0,0,0.00,0,1.00,,
+412,29,"ACCES0038","Other Accessories - Syphon Tube - Remove & Clean",1.50,$54.00,$7.70,$0.00,0.00,-1,0,0,0.00,0,1.00,,
+413,29,"ACCES0044","Other Accessories - Document Holders - Drill 5 mm drainhole",0.00,$0.00,$0.00,$0.00,1.00,0,0,0,0.00,0,1.00,,
+414,29,"ACCES0039","Other Accessories - Syphon Tube - Renew",0.00,$0.00,$0.00,$0.00,0.00,0,0,0,0.00,0,1.00,,
+415,29,"ACCES0027","Other Accessories - Dust Cap Gaskets - 3"" Teflon",0.25,$9.00,$1.33,$0.00,0.00,-1,0,0,0.00,0,1.00,,
+416,29,"RDISC0001","Rupture Disc - Replacement (Each) - Bursting Discs 65mm (3.75 & 4.4 Bar)",0.50,$18.00,$41.67,$0.00,0.00,0,1,0,0.00,0,1.00,,
+417,29,"RPCLA0031","Cladding Repairs - Patches - Aluminum - 6"" x 6""",0.75,$27.00,$7.00,$0.00,0.00,0,0,0,0.00,0,1.00,"L/S P4",
+418,29,"RPCLA0037","Cladding Repairs - Patches - Aluminum - 2' x 2'",2.00,$72.00,$16.00,$0.00,0.00,0,0,0,0.00,0,1.00,"R/S P2",
+419,30,"ISW0005","Liquid Tank  (includes Int & Ext Visual, air test of tank/steam tubes)",1.50,$54.00,$0.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+420,30,"ISW0012","UT Test / Map During Estimation    ",1.00,$36.00,$8.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+421,30,"TKOUT0006","Acid Wash Exterior",2.00,$72.00,$51.00,$0.00,0.50,-1,0,0,0.00,0,1.00,"prod","N/A"
+422,30,"TKOUT0009","Calibration chart - Install Eurotainer supplied ",0.50,$18.00,$5.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+423,30,"TKOUT0017","Decal - Complete redecal (all decals & logos)",4.00,$144.00,$125.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"crack","N/A"
+424,30,"TKOUT0030","Remove placards & stencils",1.00,$36.00,$10.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+425,30,"RPCLA0003","ALU overlay patch incl TIR rivets 1'X3'",1.75,$63.00,$13.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"faded","l/s p3"
+426,30,"STRUC0054","Side Diagonal Brace 4""x2"" Section 1 foot",1.50,$54.00,$13.49,$0.00,0.00,-1,0,0,0.00,0,1.00,"dent","l/s p1"
+427,30,"STRUC0041","Ladder Fabricate",0.00,$0.00,$0.00,$0.00,0.00,-1,1,1,0.00,0,1.00,"miss","frt l/s"
+428,30,"STRUC0028","Header - Top - Front/ Rear 4X4 Insert 1 foot ",1.50,$54.00,$11.83,$0.00,0.00,-1,0,0,0.00,0,1.00,"dent","frt top"
+429,30,"STRUC0014","Crossmember 4X4 Replace-Brenner (Bttm)",2.00,$72.00,$60.80,$0.00,0.50,-1,0,0,0.00,0,1.00,"damage","N/A"
+430,30,"ACCES0032","Manlid gasket - PTFE Rope Gasket replace",0.50,$18.00,$11.58,$0.00,0.00,-1,0,0,0.00,0,1.00,"contam","N/A"
+431,30,"ACCES0038","Outlet flange - 3"" BSP Threaded S.S.",0.25,$9.00,$98.14,$0.00,0.00,-1,0,0,0.00,0,1.00,"improp","N/A"
+432,30,"ACCES0047","Remote trip - resecure cable",0.25,$9.00,$5.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"loose","N/A"
+433,30,"ACCES0058","TIR seal replace ",0.50,$18.00,$4.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+434,30,"RDISC0008","Bursting discs 65mm (3.75 & 4.4 Bar)",0.50,$18.00,$85.13,$0.00,0.00,-1,0,0,0.00,0,1.00,"broke","N/A"
+435,30,"VALVE0029","Foot & Butterfly valves - remove, clean, refurbish, & reinstall",3.00,$108.00,$25.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"leak","N/A"
+436,30,"SRV0002","Gauges S.S. liquid filled (0-6 bar, reads in bar & PSI)",0.50,$18.00,$28.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"broke","N/A"
+437,30,"SRV0006","SRV - flame screens - replace",0.25,$9.00,$25.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+438,30,"SRV0008","SRV - Ft Vale - Reburbishment (complete seal change)",4.00,$144.00,$75.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"leak","N/A"
+439,30,"VALVE0037","Tir wire seal all valve mounting bolts",1.50,$54.00,$12.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+440,30,"DISCO0001","Buffing - due to staining - 100%",8.00,$288.00,$90.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"stain","N/A"
+441,30,"PNP0001","Passivation of complete interior",3.00,$108.00,$64.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"stain","N/A"
+442,30,"CORR0003","Pit repair - Weld - per pit (0-30 pits)",0.50,$18.00,$2.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"pitted","N/A"
+443,30,"TKIN0008","UT Test after any internal work/repairs",1.00,$36.00,$8.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+444,30,"AIR0001","2.5 year statutory test - Liquid",3.00,$108.00,$48.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+445,31,"ISW0005","Liquid Tank  (includes Int & Ext Visual, air test of tank/steam tubes)",1.50,$54.00,$0.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+446,31,"ISW0012","UT Test / Map During Estimation    ",1.00,$36.00,$8.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+447,31,"TKOUT0006","Acid Wash Exterior",2.00,$72.00,$51.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"prod","N/A"
+448,31,"TKOUT0009","Calibration chart - Install Eurotainer supplied ",0.50,$18.00,$5.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+449,31,"TKOUT0017","Decal - Complete redecal (all decals & logos)",4.00,$144.00,$125.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"crack","N/A"
+450,31,"TKOUT0030","Remove placards & stencils",1.00,$36.00,$10.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+451,31,"RPCLA0003","ALU overlay patch incl TIR rivets 1'X3'",1.75,$63.00,$13.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"faded","l/s p3"
+452,31,"STRUC0054","Side Diagonal Brace 4""x2"" Section 1 foot",1.50,$54.00,$13.49,$0.00,0.00,-1,0,0,0.00,0,1.00,"dent","l/s p1"
+453,31,"STRUC0041","Ladder Fabricate",6.00,$216.00,$87.40,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","frt l/s"
+454,31,"STRUC0028","Header - Top - Front/ Rear 4X4 Insert 1 foot ",1.50,$54.00,$11.83,$0.00,0.00,-1,0,0,0.00,0,1.00,"dent","frt top"
+455,31,"STRUC0014","Crossmember 4X4 Replace-Brenner (Bttm)",2.00,$72.00,$60.80,$0.00,0.00,-1,0,0,0.00,0,1.00,"damage","N/A"
+456,31,"ACCES0032","Manlid gasket - PTFE Rope Gasket replace",0.50,$18.00,$11.58,$0.00,0.00,-1,0,0,0.00,0,1.00,"contam","N/A"
+457,31,"ACCES0038","Outlet flange - 3"" BSP Threaded S.S.",0.25,$9.00,$98.14,$0.00,0.00,-1,0,0,0.00,0,1.00,"improp","N/A"
+458,31,"ACCES0047","Remote trip - resecure cable",0.25,$9.00,$5.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"loose","N/A"
+459,31,"ACCES0058","TIR seal replace ",0.50,$18.00,$4.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+460,31,"RDISC0008","Bursting discs 65mm (3.75 & 4.4 Bar)",0.50,$18.00,$85.13,$0.00,0.00,-1,0,0,0.00,0,1.00,"broke","N/A"
+461,31,"VALVE0029","Foot & Butterfly valves - remove, clean, refurbish, & reinstall",3.00,$108.00,$25.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"leak","N/A"
+462,31,"SRV0002","Gauges S.S. liquid filled (0-6 bar, reads in bar & PSI)",0.50,$18.00,$28.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"broke","N/A"
+463,31,"SRV0006","SRV - flame screens - replace",0.25,$9.00,$25.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+464,31,"SRV0008","SRV - Ft Vale - Reburbishment (complete seal change)",4.00,$144.00,$75.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"leak","N/A"
+465,31,"VALVE0037","Tir wire seal all valve mounting bolts",1.50,$54.00,$12.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+466,31,"DISCO0001","Buffing - due to staining - 100%",8.00,$288.00,$90.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"stain","N/A"
+467,31,"PNP0001","Passivation of complete interior",3.00,$108.00,$64.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"stain","N/A"
+468,31,"CORR0003","Pit repair - Weld - per pit (0-30 pits)",0.50,$18.00,$2.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"pitted","N/A"
+469,31,"TKIN0008","UT Test after any internal work/repairs",1.00,$36.00,$8.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+470,31,"AIR0001","2.5 year statutory test - Liquid",3.00,$108.00,$48.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+471,32,"ISW0005","Liquid Tank  (includes Int & Ext Visual, air test of tank/steam tubes)",1.50,$54.00,$0.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+472,32,"TKOUT0006","Acid Wash Exterior",2.00,$72.00,$51.00,$0.00,0.50,-1,0,0,0.00,0,1.00,"contam","N/A"
+473,32,"TKOUT0012","CSC Plate - Replace",1.00,$36.00,$20.45,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+474,32,"TKOUT0032","Renew Eurotainer logo - Large",0.75,$27.00,$5.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"contam","N/A"
+475,32,"STRUC0018","Crossmember 4X4 Replace-Consani",4.00,$144.00,$70.80,$0.00,0.00,-1,0,0,0.00,0,1.00,"dirty","N/A"
+476,32,"STRUC0030","Header - Top - Front/ Rear 4X4 Section 1 foot ",1.50,$54.00,$18.48,$0.00,0.00,-1,0,0,0.00,0,1.00,"bent","frt top"
+477,32,"RPCLA0002","ALU overlay patch incl TIR rivets 1'X2'",1.25,$45.00,$10.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"hole","l/s p2"
+478,32,"ACCES0007","Cap - 1 1/2"" Cap Gasket - Teflon",0.25,$9.00,$1.09,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+479,32,"ACCES0023","Document holder renew",0.50,$18.00,$34.48,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+480,32,"VALVE0032","Footvalve - Perolo - renew o-ring",0.50,$18.00,$20.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"leak","N/A"
+481,32,"SRV0001","Gauge - remove & plug",0.50,$18.00,$6.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+482,32,"SRV0010","SRV - Mecathermic - rebuild",4.00,$144.00,$75.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"leak","N/A"
+483,32,"ACCES0032","Manlid gasket - PTFE Rope Gasket replace",0.50,$18.00,$11.58,$0.00,0.00,-1,0,0,0.00,0,1.00,"contam","N/A"
+484,32,"DISCO0001","Buffing - due to staining - 100%",8.00,$288.00,$90.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+485,32,"PNP0001","Passivation of complete interior",3.00,$108.00,$64.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+486,32,"TKIN0008","UT Test after any internal work/repairs",1.00,$36.00,$8.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+487,32,"HYD0001","5 year statutory / hydro test - Liquid",6.00,$216.00,$31.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+488,34,"ISW0005","Liquid Tank PT  (includes Int & Ext Visual, air test of tank/steam tubes)",1.50,$54.00,$0.00,$0.00,0.00,0,0,0,0.00,0,1.00,"N/A","N/A"
+489,34,"ISW0012","UT Test / Map During Estimation    ",1.00,$36.00,$8.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+490,34,"HYD0001","5 year statutory / hydro test - Liquid",6.00,$216.00,$31.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+491,34,"PAINT0003","Touch Up Paint on FRAME (by percentage 1 = 10%)",2.00,$72.00,$26.00,$0.00,0.50,-1,0,0,0.00,0,4.00,"faded","N/A"
+492,34,"STRUC0028","Header - Top - Front/ Rear 4X4 Insert 1 foot ",1.50,$54.00,$11.83,$0.00,0.00,-1,0,0,0.00,0,1.00,"bent","frt top"
+493,34,"STRUC0042","Ladder Rung - Replace ea",1.00,$36.00,$23.00,$0.00,0.00,0,0,0,0.00,0,1.00,"corr","Rear"
+494,34,"STRUC0054","Side Diagonal Brace 4""x2"" Section 1 foot",1.50,$54.00,$13.49,$0.00,0.00,-1,0,0,0.00,0,1.00,"bent","r/s p1"
+495,34,"RPCLA0023","ALU overlay patch incl TIR rivets 6""X1'",1.00,$36.00,$7.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"hole","r/s p1"
+496,34,"DISCO0001","Buffing - due to staining - 100%",8.00,$288.00,$90.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"stain","N/A"
+497,34,"PNP0001","Passivation of complete interior",3.00,$108.00,$64.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+498,34,"TKIN0008","UT Test after any internal work/repairs",1.00,$36.00,$8.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+499,34,"ACCES0032","Manlid gasket - PTFE Rope Gasket replace",0.50,$18.00,$11.58,$0.00,0.00,-1,0,0,0.00,0,1.00,"contam","N/A"
+500,34,"ACCES0026","Fusible link - Install (w/o modifications) (Eurotainer supplied)",0.50,$18.00,$5.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+501,34,"ACCES0038","Outlet flange - replace - 3"" BSP Threaded S.S.",0.25,$9.00,$98.14,$0.00,0.00,0,0,0,0.00,0,1.00,"miss","N/A"
+502,34,"VALVE0030","Footvalve - Fort Vale - renew o-ring",0.50,$18.00,$8.50,$0.00,0.00,-1,0,0,0.00,0,1.00,"leak","N/A"
+503,34,"SRV0006","SRV - flame screens - replace",0.25,$9.00,$25.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+504,34,"VALVE0001","Airline Valve - 1 1/2 threaded air valve renew",1.00,$36.00,$40.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"leak","N/A"
+505,34,"TKOUT0006","Acid Wash Exterior",0.00,$0.00,$0.00,$0.00,0.00,-1,1,1,0.00,0,1.00,"contam","N/A"
+506,34,"TKOUT0016","Data Plate  - Resecure",0.25,$9.00,$5.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"loose","N/A"
+507,34,"TKOUT0019","Decal replace - Lightning Bolt",0.25,$9.00,$4.60,$0.00,0.00,0,0,0,0.00,0,1.00,"miss","Rear"
+508,34,"TKOUT0029","Remove & replace all Eurotainer logos (Eurotainer Supplied)",3.00,$108.00,$10.00,$0.00,1.00,-1,0,0,0.00,0,1.00,"improp","N/A"
+509,35,"ISW0005","Liquid Tank PT  (includes Int & Ext Visual, air test of tank/steam tubes)",1.50,$54.00,$0.00,$0.00,0.00,1,0,0,0.00,0,1.00,"N/A","N/A"
+510,35,"ISW0012","UT Test / Map During Estimation    ",1.00,$36.00,$8.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+511,35,"HYD0001","5 year statutory / hydro test - Liquid",6.00,$216.00,$31.00,$0.00,0.00,-1,1,0,0.00,0,1.00,"N/A","N/A"
+512,35,"PAINT0003","Touch Up Paint on FRAME (by percentage 1 = 10%)",2.00,$72.00,$26.00,$0.00,0.00,-1,0,0,0.00,0,4.00,"faded","N/A"
+513,35,"STRUC0028","Header - Top - Front/ Rear 4X4 Insert 1 foot ",1.50,$54.00,$11.83,$0.00,0.00,-1,0,0,0.00,0,1.00,"bent","frt top"
+514,35,"STRUC0054","Side Diagonal Brace 4""x2"" Section 1 foot",1.50,$54.00,$13.49,$0.00,0.00,0,1,0,0.00,0,1.00,"bent","r/s p1"
+515,35,"RPCLA0023","ALU overlay patch incl TIR rivets 6""X1'",1.00,$36.00,$7.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"hole","r/s p1"
+516,35,"DISCO0001","Buffing - due to staining - 100%",8.00,$288.00,$90.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"stain","N/A"
+517,35,"PNP0001","Passivation of complete interior",3.00,$108.00,$64.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+518,35,"TKIN0008","UT Test after any internal work/repairs",1.00,$36.00,$8.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+519,35,"ACCES0032","Manlid gasket - PTFE Rope Gasket replace",0.50,$18.00,$11.58,$0.00,0.00,-1,0,0,0.00,0,1.00,"contam","N/A"
+520,35,"ACCES0026","Fusible link - Install (w/o modifications) (Eurotainer supplied)",0.50,$18.00,$5.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"N/A","N/A"
+521,35,"ACCES0038","Outlet flange - replace - 3"" BSP Threaded S.S.",0.25,$9.00,$98.14,$0.00,0.00,1,0,0,0.00,0,1.00,"miss","N/A"
+522,35,"VALVE0030","Footvalve - Fort Vale - renew o-ring",0.50,$18.00,$8.50,$0.00,0.00,-1,0,0,0.00,0,1.00,"leak","N/A"
+523,35,"SRV0006","SRV - flame screens - replace",0.25,$9.00,$25.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"miss","N/A"
+524,35,"VALVE0001","Airline Valve - 1 1/2 threaded air valve renew",1.00,$36.00,$40.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"leak","N/A"
+525,35,"TKOUT0006","Acid Wash Exterior",2.00,$72.00,$51.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"contam","N/A"
+526,35,"TKOUT0016","Data Plate  - Resecure",0.25,$9.00,$5.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"loose","N/A"
+527,35,"TKOUT0019","Decal replace - Lightning Bolt",0.25,$9.00,$4.60,$0.00,0.00,1,0,0,0.00,0,1.00,"miss","Rear"
+528,35,"TKOUT0029","Remove & replace all Eurotainer logos (Eurotainer Supplied)",3.00,$108.00,$10.00,$0.00,0.00,-1,0,0,0.00,0,1.00,"improp","N/A"
