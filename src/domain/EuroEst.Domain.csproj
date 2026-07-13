@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>EuroEst.Domain</RootNamespace>
+    <AssemblyName>EuroEst.Domain</AssemblyName>
+  </PropertyGroup>
+</Project>

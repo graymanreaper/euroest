@@ -1,0 +1,36 @@
+name: ci-api
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "src/api/**"
+      - "src/domain/**"
+      - "src/data/**"
+      - "src/migration/**"
+      - "tests/**"
+      - "EuroEst.sln"
+      - "Directory.Build.props"
+      - ".github/workflows/ci-api.yml"
+  pull_request:
+    paths:
+      - "src/api/**"
+      - "src/domain/**"
+      - "src/data/**"
+      - "src/migration/**"
+      - "tests/**"
+      - "EuroEst.sln"
+      - "Directory.Build.props"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: "8.0.x"
+      - run: dotnet restore EuroEst.sln
+      - run: dotnet build EuroEst.sln --configuration Release --no-restore
+      - run: dotnet test EuroEst.sln --configuration Release --no-build --logger "trx;LogFileName=test-results.trx"
+        continue-on-error: true # no tests yet; will remove once tests exist
